@@ -23,7 +23,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500;1,8..60,600&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500;1,8..60,600&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" /></noscript>
 
-  <link rel="stylesheet" href="/css/style.css?v=26" />
+  <link rel="stylesheet" href="/css/style.css?v=27" />
 
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png" />
@@ -773,156 +773,190 @@
         </p>
       </div>
 
-      <div class="portfolio-grid">
-        <a class="portfolio-card portfolio-card--tone portfolio-card--rich tone-humans" href="/explainers/how-humans-learn" target="_blank" rel="noopener">
-          <p class="portfolio-card__num">Explorador<span class="portfolio-card__lang">en inglés</span></p>
-          <h3 class="portfolio-card__title">Cómo aprenden los <em>humanos</em></h3>
-          <div class="portfolio-card__stack">
-            <div class="portfolio-card__face">
-              <p class="portfolio-card__summary">Una historia interactiva del aprendizaje, la enseñanza y la evaluación: cómo las personas han compartido saberes, practicado oficios, fundado escuelas y decidido quién está calificado, desde los primeros fabricantes de herramientas hasta hoy.</p>
-              <ul class="portfolio-card__stats">
-                <li><b>114</b> temas</li>
-                <li><b>7</b> recorridos guiados</li>
-                <li><b>8</b> ejes temáticos</li>
-              </ul>
-              <p class="portfolio-card__hint" aria-hidden="true">Pase el cursor para ver más</p>
-            </div>
-            <div class="portfolio-card__detail">
-              <p class="portfolio-card__detail-head">Qué puede hacer</p>
+      <nav class="topic-nav" aria-label="Temas">
+        <a href="#topic-learning">Aprendizaje</a>
+        <a href="#topic-ai-education">Quién enseña IA</a>
+        <a href="#topic-macedonia">Macedonia</a>
+        <a href="#topic-generations">Generaciones</a>
+      </nav>
+
+      <div class="topic" id="topic-learning">
+        <div class="topic__head">
+          <h3 class="topic__title">Aprendizaje, humano y de máquina</h3>
+          <p class="topic__desc">Tres historias interactivas de cómo aprendemos y cómo aprenden las máquinas.</p>
+        </div>
+        <div class="portfolio-grid">
+            <a class="portfolio-card portfolio-card--tone portfolio-card--rich tone-humans" href="/explainers/how-humans-learn" target="_blank" rel="noopener">
+              <p class="portfolio-card__num">Explorador<span class="portfolio-card__lang">en inglés</span></p>
+              <h4 class="portfolio-card__title">Cómo aprenden los <em>humanos</em></h4>
+              <div class="portfolio-card__stack">
+                <div class="portfolio-card__face">
+                  <p class="portfolio-card__summary">Una historia interactiva del aprendizaje, la enseñanza y la evaluación: cómo las personas han compartido saberes, practicado oficios, fundado escuelas y decidido quién está calificado, desde los primeros fabricantes de herramientas hasta hoy.</p>
+                  <ul class="portfolio-card__stats">
+                    <li><b>114</b> temas</li>
+                    <li><b>7</b> recorridos guiados</li>
+                    <li><b>8</b> ejes temáticos</li>
+                  </ul>
+                  <p class="portfolio-card__hint" aria-hidden="true">Pase el cursor para ver más</p>
+                </div>
+                <div class="portfolio-card__detail">
+                  <p class="portfolio-card__detail-head">Qué puede hacer</p>
+                  <ul class="portfolio-card__list">
+                    <li>Gire una espiral 3D de registros en el tiempo, o cambie a línea de tiempo o lista</li>
+                    <li>Siga 7 recorridos guiados, como «¿Quién puede aprender?» o «Demuestre lo que sabe»</li>
+                    <li>Filtre por lugar, época y 8 ejes temáticos, del aprendizaje de oficios al acceso y el poder</li>
+                    <li>Compare predicciones pasadas sobre el aprendizaje con lo que realmente ocurrió</li>
+                    <li>Busque personas, lugares e ideas; abra cualquier registro para ver sus fuentes</li>
+                    <li>Copie cualquier selección filtrada en CSV para su propio análisis</li>
+                  </ul>
+                </div>
+              </div>
+              <span class="portfolio-card__more">Abrir el explorador <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
+            </a>
+            <a class="portfolio-card portfolio-card--tone portfolio-card--rich tone-machines" href="/explainers/how-machines-learn" target="_blank" rel="noopener">
+              <p class="portfolio-card__num">Explorador<span class="portfolio-card__lang">en inglés</span></p>
+              <h4 class="portfolio-card__title">Cómo aprenden las <em>máquinas</em></h4>
+              <div class="portfolio-card__stack">
+                <div class="portfolio-card__face">
+                  <p class="portfolio-card__summary">Una historia interactiva de los datos, la estadística, la computación y la IA, de las tablillas de Uruk a ChatGPT y la Ley de IA de la UE. Pregunta en cada paso: cuando decimos que una máquina ha aprendido, ¿qué queremos decir y cómo lo sabemos?</p>
+                  <ul class="portfolio-card__stats">
+                    <li><b>250</b> registros</li>
+                    <li><b>6</b> recorridos guiados</li>
+                    <li><b>5.000+</b> años</li>
+                  </ul>
+                  <p class="portfolio-card__hint" aria-hidden="true">Pase el cursor para ver más</p>
+                </div>
+                <div class="portfolio-card__detail">
+                  <p class="portfolio-card__detail-head">Qué puede hacer</p>
+                  <ul class="portfolio-card__list">
+                    <li>Gire una espiral 3D de 5.000 años de registros, o cambie a línea de tiempo o lista</li>
+                    <li>Siga 6 recorridos guiados, como «¿Cómo reconoce una máquina un patrón?»</li>
+                    <li>Filtre por lugar, época y 8 temas, de la cuantificación del mundo a quién decide qué cuenta</li>
+                    <li>Vea qué tan respaldado está cada registro: fuente primaria, secundaria o pista de investigación</li>
+                    <li>Busque personas, lugares e ideas, haga un recorrido de cinco minutos o déjese sorprender</li>
+                    <li>Copie cualquier selección filtrada en CSV para su propio análisis</li>
+                  </ul>
+                </div>
+              </div>
+              <span class="portfolio-card__more">Abrir el explorador <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
+            </a>
+            <a class="portfolio-card portfolio-card--tone portfolio-card--rich tone-mind" href="/explainers/mind-meets-machine" target="_blank" rel="noopener">
+              <p class="portfolio-card__num">Explorador<span class="portfolio-card__lang">en inglés</span></p>
+              <h4 class="portfolio-card__title">Mind <em>Meets</em> Machine</h4>
+              <div class="portfolio-card__stack">
+                <div class="portfolio-card__face">
+                  <p class="portfolio-card__summary">Donde la historia de la enseñanza se encuentra con la de las máquinas que aprenden: 150 hitos con fuentes junto a 150 pasajes del libro de 2025, para distinguir siempre la evidencia de la interpretación.</p>
+                  <ul class="portfolio-card__stats">
+                    <li><b>150</b> hitos</li>
+                    <li><b>15</b> capítulos</li>
+                    <li><b>23</b> preguntas abiertas</li>
+                  </ul>
+                  <p class="portfolio-card__hint" aria-hidden="true">Pase el cursor para ver más</p>
+                </div>
+                <div class="portfolio-card__detail">
+                  <p class="portfolio-card__detail-head">Qué puede hacer</p>
+                  <ul class="portfolio-card__list">
+                    <li>Lea los 15 capítulos del libro, de las preguntas de Sócrates al aula del mañana</li>
+                    <li>Siga 7 hilos: Montessori, Dewey, Freire, de Logo a Scratch, Bloom, Gardner, Vygotsky</li>
+                    <li>Filtre los pasajes por tipo: anécdota, interpretación, afirmación histórica, pronóstico</li>
+                    <li>Compruebe la evidencia de cada hito, de fuente primaria a secundaria</li>
+                    <li>Explore las 23 preguntas abiertas que la investigación aún debe resolver</li>
+                    <li>Copie cualquier selección en CSV, o consiga el libro</li>
+                  </ul>
+                </div>
+              </div>
+              <span class="portfolio-card__more">Abrir el explorador <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
+            </a>
+        </div>
+      </div>
+
+      <div class="topic" id="topic-ai-education">
+        <div class="topic__head">
+          <h3 class="topic__title">Quién enseña IA</h3>
+          <p class="topic__desc">Dos mapas de la formación en IA, dentro y fuera de la universidad.</p>
+        </div>
+        <div class="portfolio-grid">
+            <a class="portfolio-card" href="/maps/ai-non-academic">
+              <p class="portfolio-card__num">Mapa</p>
+              <h4 class="portfolio-card__title">¿Quién enseña IA <em>fuera</em> de la universidad?</h4>
+              <p class="portfolio-card__count">34 proveedores no académicos · cuadrante + globo interactivo</p>
               <ul class="portfolio-card__list">
-                <li>Gire una espiral 3D de registros en el tiempo, o cambie a línea de tiempo o lista</li>
-                <li>Siga 7 recorridos guiados, como «¿Quién puede aprender?» o «Demuestre lo que sabe»</li>
-                <li>Filtre por lugar, época y 8 ejes temáticos, del aprendizaje de oficios al acceso y el poder</li>
-                <li>Compare predicciones pasadas sobre el aprendizaje con lo que realmente ocurrió</li>
-                <li>Busque personas, lugares e ideas; abra cualquier registro para ver sus fuentes</li>
-                <li>Copie cualquier selección filtrada en CSV para su propio análisis</li>
+                <li>Credencial × profundidad práctica</li>
+                <li>Filtros por región, comprador, cuadrante</li>
+                <li>Cada proveedor con contexto y enlace</li>
               </ul>
-            </div>
-          </div>
-          <span class="portfolio-card__more">Abrir el explorador <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
-        </a>
-
-        <a class="portfolio-card portfolio-card--tone portfolio-card--rich tone-machines" href="/explainers/how-machines-learn" target="_blank" rel="noopener">
-          <p class="portfolio-card__num">Explorador<span class="portfolio-card__lang">en inglés</span></p>
-          <h3 class="portfolio-card__title">Cómo aprenden las <em>máquinas</em></h3>
-          <div class="portfolio-card__stack">
-            <div class="portfolio-card__face">
-              <p class="portfolio-card__summary">Una historia interactiva de los datos, la estadística, la computación y la IA, de las tablillas de Uruk a ChatGPT y la Ley de IA de la UE. Pregunta en cada paso: cuando decimos que una máquina ha aprendido, ¿qué queremos decir y cómo lo sabemos?</p>
-              <ul class="portfolio-card__stats">
-                <li><b>250</b> registros</li>
-                <li><b>6</b> recorridos guiados</li>
-                <li><b>5.000+</b> años</li>
-              </ul>
-              <p class="portfolio-card__hint" aria-hidden="true">Pase el cursor para ver más</p>
-            </div>
-            <div class="portfolio-card__detail">
-              <p class="portfolio-card__detail-head">Qué puede hacer</p>
+              <span class="portfolio-card__more">Abrir mapa →</span>
+            </a>
+            <a class="portfolio-card" href="/maps/ai-academic">
+              <p class="portfolio-card__num">Mapa</p>
+              <h4 class="portfolio-card__title">¿Quién enseña IA <em>dentro</em> de la universidad?</h4>
+              <p class="portfolio-card__count">32 programas académicos · doble eje + globo</p>
               <ul class="portfolio-card__list">
-                <li>Gire una espiral 3D de 5.000 años de registros, o cambie a línea de tiempo o lista</li>
-                <li>Siga 6 recorridos guiados, como «¿Cómo reconoce una máquina un patrón?»</li>
-                <li>Filtre por lugar, época y 8 temas, de la cuantificación del mundo a quién decide qué cuenta</li>
-                <li>Vea qué tan respaldado está cada registro: fuente primaria, secundaria o pista de investigación</li>
-                <li>Busque personas, lugares e ideas, haga un recorrido de cinco minutos o déjese sorprender</li>
-                <li>Copie cualquier selección filtrada en CSV para su propio análisis</li>
+                <li>Accesibilidad × profundidad de investigación</li>
+                <li>Alterna a credencial × práctica</li>
+                <li>Maestrías, online, certificados, MOOCs</li>
               </ul>
-            </div>
-          </div>
-          <span class="portfolio-card__more">Abrir el explorador <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
-        </a>
+              <span class="portfolio-card__more">Abrir mapa →</span>
+            </a>
+        </div>
+      </div>
 
-        <a class="portfolio-card portfolio-card--tone portfolio-card--rich tone-mind" href="/explainers/mind-meets-machine" target="_blank" rel="noopener">
-          <p class="portfolio-card__num">Explorador<span class="portfolio-card__lang">en inglés</span></p>
-          <h3 class="portfolio-card__title">Mind <em>Meets</em> Machine</h3>
-          <div class="portfolio-card__stack">
-            <div class="portfolio-card__face">
-              <p class="portfolio-card__summary">Donde la historia de la enseñanza se encuentra con la de las máquinas que aprenden: 150 hitos con fuentes junto a 150 pasajes del libro de 2025, para distinguir siempre la evidencia de la interpretación.</p>
-              <ul class="portfolio-card__stats">
-                <li><b>150</b> hitos</li>
-                <li><b>15</b> capítulos</li>
-                <li><b>23</b> preguntas abiertas</li>
-              </ul>
-              <p class="portfolio-card__hint" aria-hidden="true">Pase el cursor para ver más</p>
-            </div>
-            <div class="portfolio-card__detail">
-              <p class="portfolio-card__detail-head">Qué puede hacer</p>
+      <div class="topic-row">
+        <div class="topic" id="topic-macedonia">
+          <div class="topic__head">
+            <h3 class="topic__title">Macedonia</h3>
+            <p class="topic__desc">Historias de datos de Macedonia del Norte.</p>
+          </div>
+          <div class="portfolio-grid">
+            <a class="portfolio-card portfolio-card--tone portfolio-card--rich tone-roads" href="/maps/roads-of-faith-macedonia" target="_blank" rel="noopener">
+              <p class="portfolio-card__num">Mapa<span class="portfolio-card__lang">en inglés</span></p>
+              <h4 class="portfolio-card__title">Roads of <em>Faith</em> Macedonia</h4>
+              <div class="portfolio-card__stack">
+                <div class="portfolio-card__face">
+                  <p class="portfolio-card__summary">Todos los sitios religiosos registrados en OpenStreetMap en Macedonia del Norte (cristianos, musulmanes, judíos y sin especificar), unidos por un solo recorrido en auto de 7.257 km que empieza y termina en Zelenikovo.</p>
+                  <p class="portfolio-card__note"><b>Cómo leerlo:</b> los puntos son los sitios reales; la línea sigue las carreteras. Los 7.257 km son solo de manejo, hasta el punto de carretera más cercano: a menos de 100 m de 2.144 sitios y hasta 956 m (en línea recta) de otros 211, sin contar la caminata. 69 sitios a más de 1 km de una carretera transitable aparecen en el mapa, pero fuera del recorrido.</p>
+                  <ul class="portfolio-card__stats">
+                    <li><b>2.424</b> sitios</li>
+                    <li><b>80</b> municipios</li>
+                    <li><b>7.257</b> km de recorrido</li>
+                  </ul>
+                  <p class="portfolio-card__hint" aria-hidden="true">Pase el cursor para ver más</p>
+                </div>
+                <div class="portfolio-card__detail">
+                  <p class="portfolio-card__detail-head">Qué puede hacer</p>
+                  <ul class="portfolio-card__list">
+                    <li>Reproduzca el recorrido y véalo llegar a 2.355 sitios en todo el país</li>
+                    <li>Pase el cursor por un punto para ver su nombre; selecciónelo para ver su fe, municipio y número de parada</li>
+                    <li>Filtre por municipio y por fe: cristiana, musulmana, judía, sin especificar</li>
+                    <li>Busque cualquier sitio por nombre, en alfabeto latino o cirílico, o por su ID de OpenStreetMap</li>
+                    <li>Calcule el combustible y el costo de todo el recorrido en MKD, según su precio y consumo</li>
+                    <li>A menos de 77 km (cerca del 1 %) del recorrido más corto posible: unas 199 horas al volante</li>
+                  </ul>
+                </div>
+              </div>
+              <span class="portfolio-card__more">Abrir el mapa <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
+            </a>
+          </div>
+        </div>
+        <div class="topic" id="topic-generations">
+          <div class="topic__head">
+            <h3 class="topic__title">Generaciones en el trabajo</h3>
+            <p class="topic__desc">IA y colaboración entre generaciones.</p>
+          </div>
+          <div class="portfolio-grid">
+            <a class="portfolio-card" href="/talks/bridging-generations">
+              <p class="portfolio-card__num">Charla</p>
+              <h4 class="portfolio-card__title">Tendiendo Puentes entre <em>Generaciones</em></h4>
+              <p class="portfolio-card__count">16 diapositivas · 25 min · prototipos en vivo</p>
               <ul class="portfolio-card__list">
-                <li>Lea los 15 capítulos del libro, de las preguntas de Sócrates al aula del mañana</li>
-                <li>Siga 7 hilos: Montessori, Dewey, Freire, de Logo a Scratch, Bloom, Gardner, Vygotsky</li>
-                <li>Filtre los pasajes por tipo: anécdota, interpretación, afirmación histórica, pronóstico</li>
-                <li>Compruebe la evidencia de cada hito, de fuente primaria a secundaria</li>
-                <li>Explore las 23 preguntas abiertas que la investigación aún debe resolver</li>
-                <li>Copie cualquier selección en CSV, o consiga el libro</li>
+                <li>Colaboración multigeneracional con IA</li>
+                <li>Mirror Mode · MentorBridge AI · GenGames</li>
+                <li>Respaldado por SHRM, Gartner, HBR, ATD</li>
               </ul>
-            </div>
+              <span class="portfolio-card__more">Ver presentación →</span>
+            </a>
           </div>
-          <span class="portfolio-card__more">Abrir el explorador <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
-        </a>
-
-        <a class="portfolio-card portfolio-card--tone portfolio-card--rich tone-roads" href="/maps/roads-of-faith-macedonia" target="_blank" rel="noopener">
-          <p class="portfolio-card__num">Mapa<span class="portfolio-card__lang">en inglés</span></p>
-          <h3 class="portfolio-card__title">Roads of <em>Faith</em> Macedonia</h3>
-          <div class="portfolio-card__stack">
-            <div class="portfolio-card__face">
-              <p class="portfolio-card__summary">Todos los sitios religiosos registrados en OpenStreetMap en Macedonia del Norte (cristianos, musulmanes, judíos y sin especificar), unidos por un solo recorrido en auto de 7.257 km que empieza y termina en Zelenikovo.</p>
-              <p class="portfolio-card__note"><b>Cómo leerlo:</b> los puntos son los sitios reales; la línea sigue las carreteras. Los 7.257 km son solo de manejo, hasta el punto de carretera más cercano: a menos de 100 m de 2.144 sitios y hasta 956 m (en línea recta) de otros 211, sin contar la caminata. 69 sitios a más de 1 km de una carretera transitable aparecen en el mapa, pero fuera del recorrido.</p>
-              <ul class="portfolio-card__stats">
-                <li><b>2.424</b> sitios</li>
-                <li><b>80</b> municipios</li>
-                <li><b>7.257</b> km de recorrido</li>
-              </ul>
-              <p class="portfolio-card__hint" aria-hidden="true">Pase el cursor para ver más</p>
-            </div>
-            <div class="portfolio-card__detail">
-              <p class="portfolio-card__detail-head">Qué puede hacer</p>
-              <ul class="portfolio-card__list">
-                <li>Reproduzca el recorrido y véalo llegar a 2.355 sitios en todo el país</li>
-                <li>Pase el cursor por un punto para ver su nombre; selecciónelo para ver su fe, municipio y número de parada</li>
-                <li>Filtre por municipio y por fe: cristiana, musulmana, judía, sin especificar</li>
-                <li>Busque cualquier sitio por nombre, en alfabeto latino o cirílico, o por su ID de OpenStreetMap</li>
-                <li>Calcule el combustible y el costo de todo el recorrido en MKD, según su precio y consumo</li>
-                <li>A menos de 77 km (cerca del 1 %) del recorrido más corto posible: unas 199 horas al volante</li>
-              </ul>
-            </div>
-          </div>
-          <span class="portfolio-card__more">Abrir el mapa <span aria-hidden="true">↗</span><span class="sr-only"> (se abre en una pestaña nueva)</span></span>
-        </a>
-
-        <a class="portfolio-card" href="/maps/ai-non-academic">
-          <p class="portfolio-card__num">Mapa</p>
-          <h3 class="portfolio-card__title">¿Quién enseña IA <em>fuera</em> de la universidad?</h3>
-          <p class="portfolio-card__count">34 proveedores no académicos · cuadrante + globo interactivo</p>
-          <ul class="portfolio-card__list">
-            <li>Credencial × profundidad práctica</li>
-            <li>Filtros por región, comprador, cuadrante</li>
-            <li>Cada proveedor con contexto y enlace</li>
-          </ul>
-          <span class="portfolio-card__more">Abrir mapa →</span>
-        </a>
-
-        <a class="portfolio-card" href="/maps/ai-academic">
-          <p class="portfolio-card__num">Mapa</p>
-          <h3 class="portfolio-card__title">¿Quién enseña IA <em>dentro</em> de la universidad?</h3>
-          <p class="portfolio-card__count">32 programas académicos · doble eje + globo</p>
-          <ul class="portfolio-card__list">
-            <li>Accesibilidad × profundidad de investigación</li>
-            <li>Alterna a credencial × práctica</li>
-            <li>Maestrías, online, certificados, MOOCs</li>
-          </ul>
-          <span class="portfolio-card__more">Abrir mapa →</span>
-        </a>
-
-        <a class="portfolio-card" href="/talks/bridging-generations">
-          <p class="portfolio-card__num">Charla</p>
-          <h3 class="portfolio-card__title">Tendiendo Puentes entre <em>Generaciones</em></h3>
-          <p class="portfolio-card__count">16 diapositivas · 25 min · prototipos en vivo</p>
-          <ul class="portfolio-card__list">
-            <li>Colaboración multigeneracional con IA</li>
-            <li>Mirror Mode · MentorBridge AI · GenGames</li>
-            <li>Respaldado por SHRM, Gartner, HBR, ATD</li>
-          </ul>
-          <span class="portfolio-card__more">Ver presentación →</span>
-        </a>
-
+        </div>
       </div>
     </div>
   </section>
