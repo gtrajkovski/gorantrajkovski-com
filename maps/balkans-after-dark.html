@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Balkans After Dark · Goran Trajkovski</title>
+<meta name="description" content="How five Balkan electricity systems differ: hydro in Albania, coal in Kosovo, solar rising in the south."><meta property="og:title" content="The Balkans After Dark · Goran Trajkovski"><meta property="og:description" content="Five neighbors, five very different electricity grids."><meta property="og:type" content="article"><meta property="og:url" content="https://gorantrajkovski.com/maps/balkans-after-dark"><meta name="twitter:card" content="summary"><link rel="canonical" href="https://gorantrajkovski.com/maps/balkans-after-dark">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0a1119;color:#f2f6fa;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:1150px;margin:auto;padding:5vw 4vw}
+h1{font:clamp(52px,9vw,112px)/.9 Georgia,serif;margin:15px 0 25px;letter-spacing:-.065em}
+h1 em{color:#ffcb74;font-weight:normal;font-style:italic}
+p{color:#c4d2e0;line-height:1.58}
+small,.eyebrow{color:#b4c5d6}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+.panel,details{background:#101c27;border:1px solid #2e4256;border-radius:16px;padding:18px}
+button{background:#18293a;color:#f2f6fa;border:1px solid #4c647c;border-radius:8px;padding:7px 11px;cursor:pointer;font-size:13.5px;transition:background .2s,border-color .2s,color .2s}
+button:hover{background:#20364c;border-color:#7e9ab6}
+button[aria-pressed=true]{border-color:#ffcb74;color:#ffcb74;background:#242318}
+button:focus-visible{outline:2px solid #ffcb74;outline-offset:2px}
+svg{width:100%;display:block}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+details{margin-top:16px}
+a{color:#96def5}
+h2{margin:0 0 12px;font:26px Georgia,serif}
+.geolabel{fill:#b2c4d6;font:600 10px system-ui,sans-serif;text-anchor:middle;letter-spacing:.5px;pointer-events:none}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+.stat{border-top:2px solid #ffcb74;padding-top:10px}
+.stat b{display:block;font:clamp(34px,6vw,60px)/1 Georgia,serif;color:#ffcb74}
+.stat span{color:#c4d2e0;font-size:14px}
+
+.story{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;margin:30px 0}
+.beats{order:1}
+.sticky{order:2;position:sticky;top:16px;align-self:start;background:#101c27;border:1px solid #2e4256;border-radius:16px;padding:16px}
+.beat{min-height:78vh;display:flex;flex-direction:column;justify-content:center;opacity:.42;transition:opacity .35s;cursor:pointer;border-radius:12px;padding:14px}
+.beat:hover,.beat.on{opacity:1;background:rgba(24,41,58,.45)}
+.beat h3{font:clamp(26px,4vw,38px)/1.1 Georgia,serif;margin:6px 0 12px;color:#f7fafe}
+.beat p{font-size:17.5px}
+.beat .sowhat{color:#ffcb74;font-size:15px;font-weight:500}
+
+.pick-bar{display:flex;flex-direction:column;gap:8px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid #26384a}
+.pick-row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.pick-label{font-size:11.5px;text-transform:uppercase;letter-spacing:.12em;color:#b4c5d6;min-width:66px;font-weight:700}
+
+/* Scale instrument */
+.scale-instrument{
+  background:#091420;
+  border:1px solid #2a4056;
+  border-radius:12px;
+  padding:10px 12px;
+  margin-top:8px;
+}
+.scale-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  font-size:12.5px;
+  color:#dce8f4;
+  margin-bottom:6px;
+  font-variant-numeric:tabular-nums;
+  flex-wrap:wrap;
+}
+.scale-track-wrap{
+  position:relative;
+  height:14px;
+  border-radius:999px;
+  border:1px solid #455e78;
+  background:#132334;
+  overflow:visible;
+}
+.scale-gradient{
+  width:100%;
+  height:100%;
+  border-radius:999px;
+}
+.scale-dot{position:absolute;top:2px;width:10px;height:10px;border-radius:50%;background:#fff;border:1px solid #091119;opacity:.6;transform:translateX(-50%);transition:left .35s ease}
+#scaleDots{position:absolute;inset:0}
+.scale-marker{
+  position:absolute;
+  top:-4px;
+  width:4px;
+  height:22px;
+  background:#ffffff;
+  border:1px solid #091119;
+  border-radius:2px;
+  transform:translateX(-50%);
+  box-shadow:0 0 8px rgba(255,255,255,.75);
+  transition:left .35s ease;
+}
+.scale-ticks{
+  display:flex;
+  justify-content:space-between;
+  font-size:11px;
+  color:#a8baca;
+  margin-top:5px;
+  font-variant-numeric:tabular-nums;
+}
+
+.spotlight{background:#091420;border:1px solid #293e52;border-radius:10px;padding:10px 12px;margin-top:8px;font-size:13.5px;color:#dce8f4;font-variant-numeric:tabular-nums}
+.spotlight strong{color:#ffcb74}
+
+.smap{max-height:40vh;background:#081320;border-radius:10px;cursor:pointer}
+.smap path{transition:fill .6s,opacity .45s,stroke .3s,stroke-width .3s;fill-rule:evenodd}
+.smap g.country:hover path{stroke:#ffffff;stroke-width:2.5}
+.slabel{fill:#ffffff;font:700 12px system-ui,sans-serif;pointer-events:none;paint-order:stroke;stroke:#091119;stroke-width:3.2px}
+.ssub{fill:#eef5fc;font:600 10.5px system-ui,sans-serif;pointer-events:none;paint-order:stroke;stroke:#091119;stroke-width:2.8px}
+#storyChart svg{max-height:200px;margin-top:8px}
+#storyCap{color:#c4d2e0;font-size:13px;margin:8px 0 0}
+.share{display:flex;gap:10px;align-items:center;margin:20px 0;flex-wrap:wrap}
+
+@media(max-width:760px){
+  .stats{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .sticky{order:0;top:0;z-index:5;padding:10px}
+  .smap{max-height:27vh}
+  #storyChart svg{max-height:120px}
+  .beat{min-height:68vh}
+  .beat p{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  .smap path,.beat,button,.scale-marker{transition:none}
+}
+</style>
+<style>.site-home{margin:0 0 18px;font-size:13px}.site-home a{color:#b4c5d6;text-decoration:none}.site-home a:hover{color:#f2f6fa;text-decoration:underline}</style>
+</head>
+<body>
+<main><p class="site-home"><a href="/">← gorantrajkovski.com</a></p><div class="eyebrow">Electricity across five neighboring systems</div><h1>The Balkans<br><em>After Dark</em></h1><p id="lede">In 2025, solar edged past hydro in North Macedonia. Across the border, Albania and Kosovo still generated most of their electricity from very different sources.</p>
+
+<section class="stats" aria-label="Headline numbers"><div class="stat"><b>89%</b><span>of Albania's 2025 electricity came from hydro</span></div><div class="stat"><b>89%</b><span>of Kosovo's came from coal</span></div><div class="stat"><b>1.31 vs 1.27</b><span>TWh: North Macedonia's solar edged past hydro in 2025</span></div></section>
+<p><small>TWh = terawatt-hours. One TWh is roughly what 100,000 homes use in a year.</small></p>
+
+<section class="story" aria-label="Guided story"><div class="beats">
+<article class="beat on" data-i="0" tabindex="0"><div class="eyebrow">1 · The map</div><h3>Five neighbors, five different grids</h3><p>Each country’s map tint echoes its national flag while its dominant 2025 source is called out. Click any country or energy type on the right to inspect it directly, or scroll through the story.</p></article>
+<article class="beat" data-i="1" tabindex="0"><div class="eyebrow">2 · Albania</div><h3>A country that bets on rain</h3><p>About 89% of Albania's electricity comes from hydro. 2025 was its biggest generation year in this series at 9.06 TWh. In 2007 it generated only 2.83 TWh, about half of what it used, and imported the rest. Solar now supplies about 11% of its output.</p><p class="sowhat">So what: generation that swings with the weather means the country imports in bad years.</p></article>
+<article class="beat" data-i="2" tabindex="0"><div class="eyebrow">3 · Kosovo</div><h3>The coal holdout</h3><p>Kosovo generated 5.88 TWh in 2025 and used 7.46 TWh. It imported about 1.59 TWh to close the gap, and its own generation fell from 6.75 TWh the year before. Coal was still about 89% of what it generated. Wind and solar together were under 7%.</p><p class="sowhat">So what: a grid this dependent on one fuel has little room to maneuver.</p></article>
+<article class="beat" data-i="3" tabindex="0"><div class="eyebrow">4 · Solar</div><h3>The solar surge</h3><p>North Macedonia's solar output rose from 1.00 to 1.31 TWh in a year while hydro slipped from 1.37 to 1.27 TWh. Greece makes about 20% of its power from solar and 21% from wind. It also swung from net exports of 0.31 TWh to 3.01 TWh, so it is selling surplus power to its neighbors.</p><p class="sowhat">So what: solar is changing the balance in the south faster than in the north.</p></article>
+</div>
+
+<div class="sticky">
+  <div class="pick-bar" aria-label="Interactive country and energy selectors">
+    <div class="pick-row" id="countryPills">
+      <span class="pick-label">Country</span>
+    </div>
+    <div class="pick-row" id="energyPills">
+      <span class="pick-label">Energy</span>
+    </div>
+  </div>
+  <div id="storyMap"></div>
+
+  <div class="scale-instrument" id="scaleInstrument" aria-label="Share intensity scale">
+    <div class="scale-top">
+      <span id="scaleTitle">Share scale</span>
+      <span id="scaleReadout">0%</span>
+    </div>
+    <div class="scale-track-wrap">
+      <div class="scale-gradient" id="scaleGradient"></div>
+      <div id="scaleDots"></div><div class="scale-marker" id="scaleMarker" style="left:0%" title="Selected country share position"></div>
+    </div>
+    <div class="scale-ticks">
+      <span>0%</span>
+      <span id="scaleMid">—</span>
+      <span id="scaleMax">—</span>
+    </div>
+  </div>
+
+  <small id="storyLegend"></small>
+  <div class="spotlight" id="spotlight" role="status"></div>
+  <div id="storyChart"></div>
+  <p id="storyCap"></p>
+</div></section>
+
+<div class="share">
+  <button id="copyLink">Copy link to this view</button>
+  <button id="resetBeat">Follow scroll beats</button>
+  <small id="shareMsg" role="status"></small>
+</div>
+
+<details open><summary>About the data &amp; sources</summary><p>The bundled snapshot contains rounded 2024–2025 domestic generation figures from Transition Radar’s transcription of Ember’s November 17, 2026 release. Net imports use Ember figures reported by Pyzia and retain gaps where values were unavailable. Positive values mean net imports. Negative values mean net exports. Generation shares exclude imports. The map uses <a href="https://www.naturalearthdata.com/downloads/50m-cultural-vectors/">Natural Earth 1:50m boundaries</a> via World Atlas and requires an internet connection on open. Historical totals come from <a href="https://www.worldpowermonitor.com/countries/north-macedonia/history/">World Power Monitor’s Ember-based country histories</a>.</p><p><a href="https://ember-energy.org/data/yearly-electricity-data/">Ember. (2026). <i>Yearly electricity data</i>.</a> · <a href="https://ember-energy.org/data/monthly-electricity-data/">Ember. (2026). <i>Monthly electricity data</i>.</a> · <a href="https://transition-radar.com/en/power/country/north-macedonia">Transition Radar country tables</a> · <a href="https://www.pyzia.app/entities/north-macedonia/net-electricity-imports">Pyzia import series</a></p></details></main>
+<script>
+const names=['North Macedonia','Albania','Kosovo','Serbia','Greece'];
+const shortNames=['N. Macedonia','Albania','Kosovo','Serbia','Greece'];
+const keys=['Coal','Hydro','Wind','Solar','Gas','Other fossil fuels','Bioenergy','Nuclear','Other renewables','Total generation','Net imports'];
+const fuelKeys=keys.slice(0,9);
+const colors=['#d8976e','#5ccaff','#6be5c6','#ffd166','#cbb3ff','#b89b99','#a9cc78','#e4e9f0','#d2e68c'];
+const flagTones=['#d94b43','#c93b3b','#3b78d8','#c84646','#2c7fd6'];
+
+const sourceRows=[
+[[2.36,1.37,.168,1,1.29,.17,.060,0,0,6.42,.71],[2.18,1.27,.278,1.31,1.15,.17,.054,0,0,6.41,1.42]],
+[[0,8,0,.628,0,0,0,0,0,8.63,.33],[0,8.1,0,.964,0,0,0,0,0,9.06,null]],
+[[6.16,.210,.361,.024,0,.010,0,0,0,6.76,.54],[5.24,.235,.373,.024,0,.010,0,0,0,5.88,1.59]],
+[[23.3,10.1,1.23,.315,1.72,.130,.340,0,0,37.1,null],[23.7,8.03,1.48,.478,2.21,.106,.386,0,0,36.4,1.35]],
+[[3.27,3.58,12.6,11.3,21.5,4.18,.710,0,0,57.1,-.31],[2.75,3.43,12.1,11.4,23.3,4.18,.727,0,0,57.9,-3.01]]
+];
+const data={annual:{'2024':{},'2025':{}}};
+names.forEach((name,i)=>['2024','2025'].forEach((year,j)=>data.annual[year][name]=Object.fromEntries(keys.map((key,k)=>[key,sourceRows[i][j][k]]))));
+const $=id=>document.getElementById(id);
+
+const historicalTotals=[{"1990":[5.75,5.83],"1991":[5.77,5.84],"1992":[6.07,6.34],"1993":[5.18,5.79],"1994":[5.94,6.01],"1995":[6.13,6.25],"1996":[6.64,6.61],"1997":[6.73,6.8],"1998":[7.05,7.05],"1999":[6.86,6.76],"2000":[6.81,6.92],"2001":[6.37,6.8],"2002":[6.09,6.88],"2003":[6.73,7.68],"2004":[6.66,7.84],"2005":[6.94,8.54],"2006":[7.01,8.8],"2007":[6.5,8.99],"2008":[6.31,9.04],"2009":[6.82,8.26],"2010":[7.26,8.68],"2011":[6.76,9.44],"2012":[6.26,8.93],"2013":[6.09,8.52],"2014":[5.38,8.34],"2015":[5.65,8.16],"2016":[5.63,7.66],"2017":[5.6,7.58],"2018":[5.61,7.53],"2019":[5.87,7.7],"2020":[5.34,7.67],"2021":[5.53,8.01],"2022":[5.94,7.35],"2023":[6.9,7.05],"2024":[6.31,7.02],"2025":[6.41,7.33]},{"2000":[4.73,5.73],"2001":[3.69,5.44],"2002":[3.71,5.82],"2003":[5.23,6.15],"2004":[5.55,6.03],"2005":[5.39,5.76],"2006":[5.04,5.65],"2007":[2.83,5.66],"2008":[3.76,6.19],"2009":[5.2,6.6],"2010":[7.57,6.62],"2011":[4.19,7.45],"2012":[4.72,7.26],"2013":[6.96,9.28],"2014":[4.72,7.79],"2015":[5.89,7.29],"2016":[7.78,7.74],"2017":[4.53,7.44],"2018":[8.55,7.64],"2019":[5.2,7.61],"2020":[5.31,7.59],"2021":[8.94,8.39],"2022":[6.97,7.89],"2023":[9.01,8.09],"2024":[8.34,8.67],"2025":[9.06,9.94]},{"2000":[2.96,3.33],"2001":[3.73,4.2],"2002":[3.71,4.18],"2003":[3.63,4.09],"2004":[4.08,4.54],"2005":[4.46,4.73],"2006":[4.43,4.71],"2007":[4.83,5.05],"2008":[5.16,5.57],"2009":[4.97,5.46],"2010":[5.17,5.64],"2011":[5.8,6.22],"2012":[5.94,6.09],"2013":[6.52,6.18],"2014":[5.43,5.92],"2015":[6.11,6.24],"2016":[5.98,5.47],"2017":[5.92,6.28],"2018":[5.91,6.06],"2019":[6.35,6.37],"2020":[6.7,6.38],"2021":[6.91,7.6],"2022":[6.91,7.46],"2023":[6.34,7.35],"2024":[6.75,7.29],"2025":[5.88,7.46]},{"1990":[39,37],"1991":[37.7,35.4],"1992":[34.3,33.9],"1993":[30,29],"1994":[30.8,29.6],"1995":[32.2,31.8],"1996":[32.3,34.1],"1997":[35.2,36],"1998":[35.2,35.7],"1999":[30.8,32.7],"2000":[32,35],"2001":[32.6,36.6],"2002":[33.2,37.7],"2003":[34.3,37.1],"2004":[37.2,36.9],"2005":[35.9,33.9],"2006":[35.9,35.1],"2007":[36,35.9],"2008":[36.8,36.9],"2009":[37.7,36.3],"2010":[37.4,37.1],"2011":[38,37.7],"2012":[36.2,36.6],"2013":[39.2,36.7],"2014":[33.4,35],"2015":[37.6,36.7],"2016":[38.6,36.7],"2017":[36.4,37.3],"2018":[36.7,36.8],"2019":[36.9,36.9],"2020":[37.2,36.6],"2021":[37.5,38.1],"2022":[34.8,37.6],"2023":[39.3,37.1],"2024":[37,37.5],"2025":[36.4,38.4]},{"1990":[34.2,34.9],"1991":[35.2,35.8],"1992":[36.8,37.4],"1993":[37.7,38.5],"1994":[40,40.4],"1995":[40.9,41.7],"1996":[42.2,43.5],"1997":[42.8,45.1],"1998":[45.7,47.3],"1999":[48.9,49.1],"2000":[52.9,52.9],"2001":[52.5,55],"2002":[53.4,56.3],"2003":[57.3,59.4],"2004":[58.2,61],"2005":[58.7,62.5],"2006":[59.4,63.6],"2007":[62.4,66.8],"2008":[62.2,67.8],"2009":[60.3,64.7],"2010":[56.6,62.3],"2011":[58.5,61.7],"2012":[59.9,61.7],"2013":[56.4,58.3],"2014":[49.6,58.4],"2015":[51.1,60.7],"2016":[53.8,62.6],"2017":[54.8,61],"2018":[52.6,58.9],"2019":[48,57.9],"2020":[47.5,56.4],"2021":[54.2,57.9],"2022":[51.7,55.1],"2023":[48.9,53.8],"2024":[57.1,56.8],"2025":[57.9,54.9]}];
+const project=(lon,lat)=>[(lon-14.4)*34,(47-lat)*46];
+const labels=[[21.8,41.5],[19.95,40.95],[20.9,42.62],[20.85,44.1],[22.1,39.35]].map(p=>project(...p));
+const paths=[];
+let backdrop='',mapMessage='Loading geographic boundaries…';
+
+async function loadGeography(){
+ const response=await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json');
+ if(!response.ok)throw Error('Boundary download failed');
+ const atlas=await response.json();
+ const {scale,translate}=atlas.transform;
+ const arcs=atlas.arcs.map(arc=>{
+  let x=0,y=0;
+  return arc.map(([dx,dy])=>{x+=dx;y+=dy;return project(x*scale[0]+translate[0],y*scale[1]+translate[1]).map(v=>v.toFixed(1)).join(',')});
+ });
+ const geography=atlas.objects.countries.geometries;
+ const shape=name=>{
+  const geometry=geography.find(g=>g.properties.name===name);
+  if(!geometry)throw Error('Missing boundary for '+name);
+  const polygons=geometry.type==='Polygon'?[geometry.arcs]:geometry.arcs;
+  return polygons.flatMap(p=>p).map(r=>'M'+r.flatMap(i=>i<0?arcs[~i].slice().reverse():arcs[i]).join('L')+'Z').join('');
+ };
+ paths.push(...['Macedonia','Albania','Kosovo','Serbia','Greece'].map(shape));
+ const neighbors=['Hungary','Romania','Bulgaria','Montenegro','Bosnia and Herz.','Croatia','Turkey','Italy','Slovenia'];
+ backdrop=neighbors.map(n=>'<path fill="#233444" stroke="#53687d" stroke-width=".75" fill-rule="evenodd" d="'+shape(n)+'"/>').join('');
+ const annotations=[['BULGARIA',25.5,42.75],['ROMANIA',24.9,45.4],['BOSNIA & HERZ.',17.85,44.2],['MONTENEGRO',18.85,43.35],['TÜRKİYE',27.1,39.95],['Adriatic Sea',16.7,42.2],['Ionian Sea',18.9,37.9],['Aegean Sea',24.85,37.15]];
+ backdrop+=annotations.map(([name,lon,lat])=>{const [x,y]=project(lon,lat);return '<text class="geolabel" x="'+x+'" y="'+y+'">'+name+'</text>'}).join('');
+ mapMessage='';
+ storyBuilt=false;
+ renderStory();
+}
+
+const fmt=(v,d=2)=>v==null?'—':Number(v).toLocaleString('en',{maximumFractionDigits:d});
+const share=(row,key)=>row?.[key]!=null&&row['Total generation']>0?100*row[key]/row['Total generation']:null;
+const dominant=row=>{let b=0;for(let i=1;i<9;i++)if((row[keys[i]]||0)>(row[keys[b]]||0))b=i;return b};
+
+$('countryPills').innerHTML='<span class="pick-label">Country</span>'+names.map((n,i)=>
+ '<button type="button" data-cidx="'+i+'" aria-pressed="false">'+shortNames[i]+'</button>'
+).join('');
+
+$('energyPills').innerHTML='<span class="pick-label">Energy</span>'+fuelKeys.map(k=>
+ '<button type="button" data-fuel="'+k+'" aria-pressed="false">'+k+'</button>'
+).join('');
+
+const beatPresets=[
+ {fuel:null,country:null,focus:[],chart:'mix'},
+ {fuel:'Hydro',country:1,focus:[1],c:1,chart:'line'},
+ {fuel:'Coal',country:2,focus:[2],c:2,chart:'line'},
+ {fuel:'Solar',country:0,focus:[0,4],c:0,chart:'solar'}
+];
+
+let beat=0, activeFuel=null, activeCountry=null, storyBuilt=false, manualOverride=false;
+
+function buildStoryMap(){
+ if(storyBuilt||!paths.length)return;
+ $('storyMap').innerHTML='<svg class="smap" viewBox="0 0 469 563" role="img" aria-label="Interactive map of the five Balkan countries">'+backdrop+paths.map((p,i)=>
+  '<g class="country" role="button" tabindex="0" data-s="'+i+'" aria-label="'+names[i]+'"><path stroke-width="1.4" d="'+p+'"/><text class="slabel" text-anchor="middle" x="'+labels[i][0]+'" y="'+labels[i][1]+'">'+shortNames[i]+'</text><text class="ssub" data-sub="'+i+'" text-anchor="middle" x="'+labels[i][0]+'" y="'+(labels[i][1]+14)+'"></text></g>'
+ ).join('')+'</svg>';
+
+ $('storyMap').querySelectorAll('[data-s]').forEach(g=>{
+  const idx=+g.dataset.s;
+  g.addEventListener('click',()=>selectCountry(idx));
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectCountry(idx)}});
+ });
+ storyBuilt=true;
+}
+
+function updateScaleInstrument(rows, fuelToShow, countryToShow, topVal){
+ const cIdx = countryToShow != null ? countryToShow : 0;
+ const cName = names[cIdx];
+ const cRow = rows[cName] || {};
+ const domIdx = dominant(cRow);
+ const activeKey = fuelToShow || keys[domIdx];
+ const fIdx = keys.indexOf(activeKey);
+ const accent = colors[fIdx] || '#ffcb74';
+
+ const allShares = names.map(n => share(rows[n], activeKey) ?? 0);
+ const maxScale = Math.max(...allShares, 1);
+ const cShare = share(cRow, activeKey) ?? 0;
+ const posPct = Math.min(100, Math.max(0, (cShare / maxScale) * 100));
+
+ $('scaleTitle').innerHTML = `<i class="dot" style="background:${accent}"></i><strong>${activeKey}</strong> share scale across the 5 grids`;
+ const topI = allShares.indexOf(Math.max(...allShares));
+ $('scaleReadout').innerHTML = countryToShow != null
+  ? `<strong>${shortNames[cIdx]}</strong>: ${fmt(cShare, 1)}% <small>(max ${fmt(maxScale, 1)}%)</small>`
+  : `Highest: <strong>${shortNames[topI]}</strong> ${fmt(allShares[topI], 1)}%`;
+ $('scaleGradient').style.background = `linear-gradient(90deg, #132334 0%, color-mix(in srgb, ${accent} 50%, #132334) 50%, ${accent} 100%)`;
+ $('scaleMarker').style.display = countryToShow != null ? '' : 'none';
+ $('scaleMarker').style.left = `${posPct.toFixed(1)}%`;
+ $('scaleDots').innerHTML = names.map((n,i)=>`<span class="scale-dot" title="${n}: ${fmt(allShares[i],1)}%" style="left:${(allShares[i]/maxScale*100).toFixed(1)}%"></span>`).join('');
+ $('scaleMarker').title = `${shortNames[cIdx]}: ${fmt(cShare, 1)}% of ${fmt(maxScale, 1)}% regional max`;
+ $('scaleMid').textContent = `${fmt(maxScale * 0.5, 0)}%`;
+ $('scaleMax').textContent = `${fmt(maxScale, 1)}% (top)`;
+}
+
+function lineChart(ci){
+ const years=Array.from({length:26},(_,i)=>2000+i),h=historicalTotals[ci];
+ const gen=years.map(y=>h[y]?.[0]??0),dem=years.map(y=>h[y]?.[1]??0),max=Math.max(5,Math.ceil(Math.max(...gen,...dem)));
+ const x=i=>40+i*20.4,y=v=>170-v/max*140,pts=a=>a.map((v,i)=>x(i)+','+y(v)).join(' ');
+ let yg=y(gen[25]),yd=y(dem[25]);if(Math.abs(yg-yd)<13){if(yg<yd){yg-=7;yd+=7}else{yd-=7;yg+=7}}
+ return '<svg viewBox="0 0 640 200" role="img" aria-label="'+names[ci]+' generation versus demand since 2000"><path d="M40 20V170H550" stroke="#5d768e" fill="none"/><text x="2" y="26" fill="#d4e2ef" font-size="11">'+max+' TWh</text><text x="14" y="173" fill="#d4e2ef" font-size="11">0</text><polyline fill="none" stroke="#ffcb74" stroke-width="2.5" points="'+pts(gen)+'"/><polyline fill="none" stroke="#6be5c6" stroke-width="2.5" stroke-dasharray="6 4" points="'+pts(dem)+'"/><text x="556" y="'+yg+'" fill="#ffcb74" font-size="12">Generation</text><text x="556" y="'+yd+'" fill="#6be5c6" font-size="12">Demand</text>'+years.filter((_,i)=>i%5===0).map(yr=>'<text x="'+x(yr-2000)+'" y="192" text-anchor="middle" fill="#d4e2ef" font-size="11">'+yr+'</text>').join('')+'</svg>';
+}
+
+function mixChart(){
+ const rows=data.annual['2025'];
+ return '<svg viewBox="0 0 640 170" role="img" aria-label="Generation mix by country, 2025">'+names.map((n,r)=>{let acc=0;return '<text x="0" y="'+(r*32+22)+'" fill="#f2f6fa" font-size="13">'+shortNames[r]+'</text>'+fuelKeys.map((k,i)=>{const w=(share(rows[n],k)||0)*4.6,s='<rect x="'+(130+acc)+'" y="'+(r*32+8)+'" width="'+w+'" height="20" fill="'+colors[i]+'"><title>'+n+' '+k+' '+fmt(share(rows[n],k),1)+'%</title></rect>';acc+=w;return s}).join('')}).join('')+'</svg>';
+}
+
+function solarChart(){
+ const mx=Math.max(...['2024','2025'].flatMap(yr=>names.map(n=>share(data.annual[yr][n],'Solar')||0)),1);
+ return '<svg viewBox="0 0 640 190" role="img" aria-label="Solar share of generation, 2024 and 2025">'+names.map((n,r)=>['2024','2025'].map((yr,j)=>{const v=share(data.annual[yr][n],'Solar')||0;return (j?'':'<text x="0" y="'+(r*36+22)+'" fill="#f2f6fa" font-size="13">'+shortNames[r]+'</text>')+'<rect x="130" y="'+(r*36+4+j*14)+'" width="'+(v/mx*400)+'" height="12" fill="'+(j?'#ffcb74':'#7e96ae')+'"/><text x="'+(136+v/mx*400)+'" y="'+(r*36+14+j*14)+'" fill="#d4e2ef" font-size="11">'+yr+' · '+fmt(v,1)+'%</text>'}).join('')).join('')+'</svg>';
+}
+
+function fuelBars(fuel,cIdx){
+ const accent=colors[keys.indexOf(fuel)];
+ const vals=names.map(n=>['2024','2025'].map(yr=>share(data.annual[yr][n],fuel)||0));
+ const mx=Math.max(...vals.flat(),1);
+ return '<svg viewBox="0 0 640 190" role="img" aria-label="'+fuel+' share of generation, 2024 and 2025">'+names.map((n,r)=>{
+  const sel=cIdx===r;
+  return '<text x="0" y="'+(r*36+22)+'" fill="'+(sel?'#ffcb74':'#f2f6fa')+'" font-size="13" font-weight="'+(sel?700:400)+'">'+(sel?'▶ ':'')+shortNames[r]+'</text>'+vals[r].map((v,j)=>{
+   const w=v/mx*400,yr=['2024','2025'][j];
+   return '<rect x="130" y="'+(r*36+4+j*14)+'" width="'+w+'" height="12" rx="2" fill="'+(j?accent:'#7e96ae')+'" opacity="'+(cIdx==null||sel?1:.5)+'"><title>'+n+' '+yr+' · '+fmt(v,1)+'%</title></rect><text x="'+(136+w)+'" y="'+(r*36+14+j*14)+'" fill="#d4e2ef" font-size="11">'+yr+' · '+fmt(v,1)+'%</text>';
+  }).join('');
+ }).join('')+'</svg>';
+}
+
+function updateSpotlight(rows){
+ const cIdx = activeCountry != null ? activeCountry : (beatPresets[beat].country ?? 0);
+ const cName = names[cIdx];
+ const cRow = rows[cName] || {};
+ const domIdx = dominant(cRow);
+ const chosenFuel = activeFuel || beatPresets[beat].fuel || keys[domIdx];
+ const fVal = cRow[chosenFuel];
+ const fShare = share(cRow, chosenFuel);
+ const net = cRow['Net imports'];
+ const netTxt = net == null ? 'net balance unavailable' : (net > 0 ? `net importer (+${fmt(net,2)} TWh)` : `net exporter (${fmt(net,2)} TWh)`);
+ $('spotlight').innerHTML = `<strong>${cName} (2025)</strong> · Total generation: <strong>${fmt(cRow['Total generation'],2)} TWh</strong> · <strong>${chosenFuel}</strong>: <strong>${fShare!=null?fmt(fShare,1)+'%':'—'}</strong> (${fVal!=null?fmt(fVal,2)+' TWh':'—'}) · <small>${netTxt}</small>`;
+}
+
+function renderStory(){
+ const rows=data.annual['2025'];
+ const preset=beatPresets[beat];
+ const fuelToShow=activeFuel ?? preset.fuel;
+ const countryToShow=activeCountry ?? preset.country;
+
+ $('countryPills').querySelectorAll('button[data-cidx]').forEach(btn=>{
+  btn.setAttribute('aria-pressed', String(+btn.dataset.cidx === activeCountry));
+ });
+ $('energyPills').querySelectorAll('button[data-fuel]').forEach(btn=>{
+  btn.setAttribute('aria-pressed', String(btn.dataset.fuel === activeFuel));
+ });
+
+ buildStoryMap();
+ const topVal=fuelToShow?Math.max(...names.map(n=>share(rows[n],fuelToShow)||0)):0;
+
+ if(!storyBuilt){
+  $('storyMap').innerHTML='<p><small>'+(mapMessage||'Map unavailable.')+' The charts below still work.</small></p>';
+ } else {
+  const max=fuelToShow?Math.max(topVal,1):1;
+  const fIdx=fuelToShow?keys.indexOf(fuelToShow):-1;
+  $('storyMap').querySelectorAll('g.country').forEach(g=>{
+   const i=+g.dataset.s, n=names[i], val=share(rows[n],fuelToShow)||0;
+   const domIdx=dominant(rows[n]);
+   const blendPct=fuelToShow?Math.min(82,Math.max(18,Math.round((val/max)*80))):36;
+   const mixTarget=fuelToShow?colors[fIdx]:colors[domIdx];
+   const fill='color-mix(in srgb,'+mixTarget+' '+blendPct+'%,'+flagTones[i]+')';
+   const isSelected=countryToShow!=null?countryToShow===i:preset.focus.includes(i);
+   const pathEl=g.querySelector('path');
+   pathEl.setAttribute('fill',fill);
+   g.setAttribute('opacity',(countryToShow==null && !preset.focus.length) || isSelected ? 1 : 0.45);
+   pathEl.setAttribute('stroke',countryToShow===i?'#ffcb74':isSelected?'#ffffff':'#dce8f4');
+   pathEl.setAttribute('stroke-width',countryToShow===i?'2.7':isSelected?'2.1':'1.3');
+   const subEl=g.querySelector('text[data-sub]');
+   subEl.textContent=fuelToShow
+    ? (share(rows[n],fuelToShow)!=null?fmt(share(rows[n],fuelToShow),0)+'% '+fuelToShow:'—')
+    : keys[domIdx]+' '+fmt(share(rows[n],keys[domIdx]),0)+'%';
+  });
+ }
+
+ updateScaleInstrument(rows, fuelToShow, countryToShow, topVal);
+
+ $('storyLegend').innerHTML=fuelToShow
+  ? fuelToShow+' share · flag-tinted fills scaled to max ('+fmt(topVal,0)+'%) · dots on the scale mark each country, the white bar marks your pick'
+  : [...new Set(names.map(n=>dominant(rows[n])))].map(i=>'<i class="dot" style="background:'+colors[i]+'"></i>'+keys[i]).join(' &nbsp; ')+' · <small>Tones echo country flags</small>';
+
+ const chartCountry = countryToShow != null ? countryToShow : preset.c;
+ const chartFuel = activeFuel || (preset.chart==='solar' ? 'Solar' : null);
+ if(chartFuel){
+  $('storyChart').innerHTML=fuelBars(chartFuel,countryToShow);
+  $('storyCap').textContent=chartFuel+' share of domestic generation, 2024 vs. 2025. Bars scale to the highest value shown.';
+ } else if(chartCountry != null){
+  $('storyChart').innerHTML=lineChart(chartCountry);
+  $('storyCap').textContent=names[chartCountry]+': electricity generated vs. consumed, 2000–2025 (TWh).';
+ } else {
+  $('storyChart').innerHTML=mixChart();
+  $('storyCap').textContent='Largest source of 2025 generation, by country (with flag-inspired hues).';
+ }
+
+ updateSpotlight(rows);
+}
+
+function selectCountry(cIdx){
+ manualOverride=true;
+ activeCountry = (activeCountry === cIdx) ? null : cIdx;
+ renderStory();
+ saveState();
+}
+
+function selectFuel(fuelName){
+ manualOverride=true;
+ activeFuel = (activeFuel === fuelName) ? null : fuelName;
+ renderStory();
+ saveState();
+}
+
+$('countryPills').addEventListener('click',e=>{
+ const btn=e.target.closest('[data-cidx]');
+ if(btn) selectCountry(+btn.dataset.cidx);
+});
+$('energyPills').addEventListener('click',e=>{
+ const btn=e.target.closest('[data-fuel]');
+ if(btn) selectFuel(btn.dataset.fuel);
+});
+$('resetBeat').onclick=()=>{
+ manualOverride=false;
+ activeCountry=null;
+ activeFuel=null;
+ renderStory();
+ saveState();
+};
+
+function saveState(){
+ const p=new URLSearchParams({beat:String(beat)});
+ if(activeCountry!=null) p.set('country', names[activeCountry]);
+ if(activeFuel) p.set('fuel', activeFuel);
+ try{history.replaceState(null,'','#'+p)}catch(e){}
+}
+
+function loadState(){
+ const p=new URLSearchParams(location.hash.slice(1));
+ const b=Number(p.get('beat'));
+ if(Number.isInteger(b)&&b>=0&&b<beatPresets.length){
+  beat=b;
+  document.querySelectorAll('.beat').forEach((el,idx)=>el.classList.toggle('on',idx===beat));
+ }
+ const cName=p.get('country');
+ if(cName && names.includes(cName)){ activeCountry=names.indexOf(cName); manualOverride=true; }
+ const fName=p.get('fuel');
+ if(fName && fuelKeys.includes(fName)){ activeFuel=fName; manualOverride=true; }
+}
+
+loadState();
+
+function activateBeatFromScroll(idx){
+ beat=idx;
+ document.querySelectorAll('.beat').forEach((el,i)=>el.classList.toggle('on',i===beat));
+ if(!manualOverride){
+  activeCountry=null;
+  activeFuel=null;
+ }
+ renderStory();
+ saveState();
+}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)activateBeatFromScroll(+e.target.dataset.i)}),{rootMargin:'-45% 0px -45% 0px'});
+document.querySelectorAll('.beat').forEach(b=>{
+ const idx=+b.dataset.i;
+ b.addEventListener('click',()=>{
+  beat=idx;
+  document.querySelectorAll('.beat').forEach((el,i)=>el.classList.toggle('on',i===beat));
+  activeCountry=null;
+  activeFuel=null;
+  manualOverride=false;
+  renderStory();
+  saveState();
+ });
+ b.addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){
+   e.preventDefault();
+   b.click();
+  }
+ });
+ io.observe(b);
+});
+
+$('copyLink').onclick=async()=>{saveState();try{await navigator.clipboard.writeText(location.href);$('shareMsg').textContent='Link copied.'}catch(e){$('shareMsg').textContent='Copy the address from your browser bar.'}};
+
+renderStory();
+loadGeography().catch(()=>{mapMessage='Geographic boundaries could not load. The charts below still work.';renderStory()});
+</script><!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "342b1e229123451f9c2d370929703f52"}'></script><!-- End Cloudflare Web Analytics -->
+</html>

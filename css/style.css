@@ -1769,6 +1769,8 @@ body, .nav, .service, .case, .portfolio-card, .contact-card, .artifact, .speakin
 :root[data-theme="dark"] .tone-roads    { --tone: #6FD3C4; }
 .tone-pepper   { --tone: #9E2236; }
 :root[data-theme="dark"] .tone-pepper   { --tone: #F28B9C; }
+.tone-balkans  { --tone: #5E6E10; }
+:root[data-theme="dark"] .tone-balkans  { --tone: #CADB6E; }
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
   overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
