@@ -126,13 +126,13 @@ h2{margin:0 0 12px;font:26px Georgia,serif}
 <main><p class="site-home"><a href="/">← gorantrajkovski.com</a></p><div class="eyebrow">Electricity across five neighboring systems</div><h1>The Balkans<br><em>After Dark</em></h1><p id="lede">In 2025, solar edged past hydro in North Macedonia. Across the border, Albania and Kosovo still generated most of their electricity from very different sources.</p>
 
 <section class="stats" aria-label="Headline numbers"><div class="stat"><b>89%</b><span>of Albania's 2025 electricity came from hydro</span></div><div class="stat"><b>89%</b><span>of Kosovo's came from coal</span></div><div class="stat"><b>1.31 vs 1.27</b><span>TWh: North Macedonia's solar edged past hydro in 2025</span></div></section>
-<p><small>TWh = terawatt-hours. One TWh is roughly what 100,000 homes use in a year.</small></p>
+<p><small>TWh = terawatt-hours. One TWh is roughly what 200,000 to 300,000 homes in the region use in a year.</small></p>
 
 <section class="story" aria-label="Guided story"><div class="beats">
 <article class="beat on" data-i="0" tabindex="0"><div class="eyebrow">1 · The map</div><h3>Five neighbors, five different grids</h3><p>Each country’s map tint echoes its national flag while its dominant 2025 source is called out. Click any country or energy type on the right to inspect it directly, or scroll through the story.</p></article>
 <article class="beat" data-i="1" tabindex="0"><div class="eyebrow">2 · Albania</div><h3>A country that bets on rain</h3><p>About 89% of Albania's electricity comes from hydro. 2025 was its biggest generation year in this series at 9.06 TWh. In 2007 it generated only 2.83 TWh, about half of what it used, and imported the rest. Solar now supplies about 11% of its output.</p><p class="sowhat">So what: generation that swings with the weather means the country imports in bad years.</p></article>
 <article class="beat" data-i="2" tabindex="0"><div class="eyebrow">3 · Kosovo</div><h3>The coal holdout</h3><p>Kosovo generated 5.88 TWh in 2025 and used 7.46 TWh. It imported about 1.59 TWh to close the gap, and its own generation fell from 6.75 TWh the year before. Coal was still about 89% of what it generated. Wind and solar together were under 7%.</p><p class="sowhat">So what: a grid this dependent on one fuel has little room to maneuver.</p></article>
-<article class="beat" data-i="3" tabindex="0"><div class="eyebrow">4 · Solar</div><h3>The solar surge</h3><p>North Macedonia's solar output rose from 1.00 to 1.31 TWh in a year while hydro slipped from 1.37 to 1.27 TWh. Greece makes about 20% of its power from solar and 21% from wind. It also swung from net exports of 0.31 TWh to 3.01 TWh, so it is selling surplus power to its neighbors.</p><p class="sowhat">So what: solar is changing the balance in the south faster than in the north.</p></article>
+<article class="beat" data-i="3" tabindex="0"><div class="eyebrow">4 · Solar</div><h3>The solar surge</h3><p>North Macedonia's solar output rose from 1.00 to 1.31 TWh in a year while hydro slipped from 1.37 to 1.27 TWh. Greece makes about 20% of its power from solar and 21% from wind. It also swung from net exports of 0.31 TWh to 3.01 TWh, so it is selling surplus power to its neighbors.</p><p class="sowhat">So what: solar now supplies about a fifth of the power in Greece and North Macedonia, while Serbia and Kosovo still get under 2% from it.</p></article>
 </div>
 
 <div class="sticky">
@@ -389,7 +389,7 @@ function renderStory(){
   $('storyCap').textContent=names[chartCountry]+': electricity generated vs. consumed, 2000–2025 (TWh).';
  } else {
   $('storyChart').innerHTML=mixChart();
-  $('storyCap').textContent='Largest source of 2025 generation, by country (with flag-inspired hues).';
+  $('storyCap').textContent='2025 generation mix by country. Hover a segment for its share.';
  }
 
  updateSpotlight(rows);
