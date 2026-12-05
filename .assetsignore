@@ -1,0 +1,6 @@
+# Files Cloudflare should not publish with the site.
+# github-media/ holds images that Cloudflare's build refuses (for reasons its
+# build log doesn't show us on GitHub). Pages load them from GitHub through jsDelivr,
+# pinned to the commit that added them, e.g.
+# https://cdn.jsdelivr.net/gh/gtrajkovski/gorantrajkovski-com@<commit>/github-media/plazma/<file>
+github-media/
