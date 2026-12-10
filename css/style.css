@@ -1161,6 +1161,9 @@ body, .nav, .service, .case, .portfolio-card, .contact-card, .artifact, .speakin
     padding: 0 var(--gutter);
     row-gap: 24px;
   }
+  /* The script copies the logos once for the seamless loop; a static grid
+     would show every logo twice, so hide the copy here. */
+  .marquee__track > [aria-hidden="true"] { display: none; }
 }
 
 /* --- Track Record --- */
