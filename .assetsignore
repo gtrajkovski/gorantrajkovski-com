@@ -1,0 +1,6 @@
+# Keep repository internals out of the deployed site (wrangler serves the repo root).
+.git
+.claude
+.wrangler
+node_modules
+.assetsignore
