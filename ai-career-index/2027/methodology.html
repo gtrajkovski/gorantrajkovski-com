@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Methodology — AI Career Index 2027 | Goran Trajkovski</title>
+  <meta name="description" content="How the AI Career Index 2027 sample was built and coded, with definitions, denominators, limitations, and reproduction notes." />
+  <meta name="author" content="Goran Trajkovski" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Methodology — AI Career Index 2027 | Goran Trajkovski" />
+  <meta property="og:description" content="How the AI Career Index 2027 sample was built and coded, with definitions, denominators, limitations, and reproduction notes." />
+  <meta property="og:url" content="https://gorantrajkovski.com/ai-career-index/2027/methodology" />
+  <meta property="og:image" content="https://gorantrajkovski.com/assets/img/ai-career-index/infographic-2027.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://gorantrajkovski.com/ai-career-index/2027/methodology" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500;1,8..60,600&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500;1,8..60,600&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" /></noscript>
+
+  <link rel="stylesheet" href="/css/style.css?v=33" />
+  <link rel="stylesheet" href="/ai-career-index/2027/aici.css?v=1" />
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#0E0E0C" />
+
+  <script>
+    (function(){var t=localStorage.getItem('gt-theme')||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);})();
+  </script>
+  <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"AI Career Index 2027","description":"Skill mentions in 10,000 unique open U.S. AI-related job postings (Stapply snapshot, Dec. 13, 2026).","url":"https://gorantrajkovski.com/ai-career-index/2027/","creator":{"@type":"Person","name":"Goran Trajkovski","url":"https://gorantrajkovski.com/"},"license":"https://creativecommons.org/publicdomain/zero/1.0/","temporalCoverage":"2025-12-12/2026-12-12","spatialCoverage":"United States","isBasedOn":"https://data.stapply.ai/"}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to content</a>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__wrap">
+      <a href="/" class="nav__brand">
+        <span class="nav__brand-mark">GT</span>
+        <span class="nav__brand-name">Goran Trajkovski</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="/#services">Services</a></li>
+        <li class="nav__group">
+          <button type="button" class="nav__group-btn" aria-haspopup="true" aria-expanded="false">Work <svg class="nav__caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <ul class="nav__menu">
+            <li><a href="/#work">Selected work</a></li>
+            <li><a href="/portfolio">Portfolio</a></li>
+            <li><a href="/labs">Labs</a></li>
+            <li><a href="/record/">The Record</a></li>
+          </ul>
+        </li>
+        <li class="nav__group">
+          <button type="button" class="nav__group-btn" aria-haspopup="true" aria-expanded="false">Writing <svg class="nav__caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <ul class="nav__menu">
+            <li><a href="/#books">Books</a></li>
+            <li><a href="/#fiction">Fiction</a></li>
+            <li><a href="/hosted-cognition/">Hosted Cognition</a></li>
+            <li><a href="/art-of-human-centered-ai/">The Art of Human-Centered AI</a></li>
+            <li><a href="/ai-and-education/">AI &amp; Education</a></li>
+          </ul>
+        </li>
+        <li class="nav__group">
+          <button type="button" class="nav__group-btn" aria-haspopup="true" aria-expanded="false">About <svg class="nav__caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <ul class="nav__menu">
+            <li><a href="/#about">Bio</a></li>
+            <li><a href="/#track">CV</a></li>
+            <li><a href="/#insights">Insights</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <a href="/" hreflang="en">EN</a>
+            <a href="/es/" hreflang="es">ES</a>
+            <a href="/mk/" hreflang="mk">MK</a>
+          </div>
+        </li>
+        <li><a href="/#contact" class="nav__cta">Talk to us</a></li>
+      </ul>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="nav__toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="content">
+  <header class="hero aici-hero" id="top">
+    <div class="container hero__inner">
+      <div class="hero__main">
+        <p class="section__eyebrow">AI Career Index 2027 · Methodology</p>
+        <h1 class="hero__title">Methodology and <em>findings</em>.</h1>
+        <p class="hero__sub">Definitions, denominators, limitations, and reproduction notes for the 2027 edition.</p>
+        <nav class="aici-subnav" aria-label="AI Career Index"><a href="/ai-career-index/2027/">Dashboard</a><a href="/ai-career-index/2027/methodology" aria-current="page">Methodology</a><a href="/ai-career-index/2027/downloads">Data &amp; downloads</a></nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="section aici-section">
+    <div class="container">
+      <article class="aici-prose">
+<h2>What the title means</h2>
+<p><strong>AI Career Index 2027</strong> is a career-planning guide for 2027. It is not a forecast and it does not claim to contain 2027 job postings. The original observed sample is a cross-section of open U.S. postings collected from the Stapply snapshot on <strong>13 December 2026</strong>; source-reported posting dates in the sample range from <strong>2025-12-12 to 2026-12-12</strong>.</p>
+<h2>Research question</h2>
+<p>What capabilities appear in current U.S. postings for AI/ML occupations and closely adjacent technical, product, and governance roles?</p>
+<h2>Data sources</h2>
+<ol><li><strong>Original current-posting study:</strong> Stapply's public jobs snapshot (<code>all.parquet</code>), 9.2 million open jobs on collection day, declared deduplicated and released under CC0 1.0. Source: <a href="https://data.stapply.ai/" rel="noopener">https://data.stapply.ai/</a></li><li><strong>Historical benchmark only:</strong> Stanford HAI, <em>AI Index Report 2026</em>, Chapter 4, Jobs, using Lightcast data through 2025. Source: <a href="https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf" rel="noopener">https://hai.stanford.edu/assets/files/ai_index_report_2026_chapter_4_economy.pdf</a></li></ol>
+<p>The two sources are <strong>not pooled</strong>. Their collection systems, taxonomies, universes, and denominators differ.</p>
+<h2>Sample construction</h2>
+<ul><li>Universe: Stapply rows where <code>country_iso = 'US'</code>, <code>is_stale</code> is false or null, on 13 December 2026.</li><li>Inclusion: (a) an explicit AI/ML occupational signal in the title, or (b) a technical/product/governance title plus an AI signal in the description.</li><li>Exclusion: bare “AI” in body prose by itself; this reduces false positives from company descriptions and boilerplate.</li><li>Deduplication: Stapply's own cross-source deduplication, followed by one record per normalized company + title + location. A stable hash of <code>global_id</code> selects 10,000 rows after filtering.</li><li>Final denominator: <strong>N = 10,000 unique postings</strong>. Skill prevalence = postings mentioning the skill / 10,000. A posting can mention multiple skills, so percentages do not sum to 100%.</li></ul>
+<h2>Skill taxonomy and extraction</h2>
+<p>The codebook contains 43 reported concepts covering foundations, AI methods, GenAI/agents, data, cloud/MLOps, software engineering, governance, and professional capabilities. Matching is case-insensitive regular expressions with explicit synonyms (for example, <code>AWS|Amazon Web Services</code>; <code>LLM|large language model</code>). The full operational taxonomy is in <code>source/collect_and_analyze.py</code>.</p>
+<p>This is transparent dictionary matching, not a semantic classifier. It measures explicit text mentions, not proficiency level, importance, or whether a skill is required versus preferred.</p>
+<h2>Main observed results</h2>
+<div class="aici-table"><table><thead><tr><th class="">Skill</th><th class="num">Postings</th><th class="num">Prevalence (N=10,000)</th></tr></thead><tbody><tr><td class="">Machine learning</td><td class="num">4,786</td><td class="num">47.86%</td></tr><tr><td class="">Python</td><td class="num">4,650</td><td class="num">46.50%</td></tr><tr><td class="">Large language models</td><td class="num">3,442</td><td class="num">34.42%</td></tr><tr><td class="">APIs</td><td class="num">3,094</td><td class="num">30.94%</td></tr><tr><td class="">AI agents</td><td class="num">2,848</td><td class="num">28.48%</td></tr><tr><td class="">Communication</td><td class="num">2,634</td><td class="num">26.34%</td></tr><tr><td class="">Artificial intelligence</td><td class="num">2,573</td><td class="num">25.73%</td></tr><tr><td class="">AWS</td><td class="num">2,448</td><td class="num">24.48%</td></tr><tr><td class="">SQL</td><td class="num">2,239</td><td class="num">22.39%</td></tr><tr><td class="">Generative AI</td><td class="num">1,967</td><td class="num">19.67%</td></tr><tr><td class="">CI/CD</td><td class="num">1,853</td><td class="num">18.53%</td></tr><tr><td class="">Azure</td><td class="num">1,750</td><td class="num">17.50%</td></tr><tr><td class="">Cloud</td><td class="num">1,705</td><td class="num">17.05%</td></tr><tr><td class="">JavaScript/TypeScript</td><td class="num">1,409</td><td class="num">14.09%</td></tr><tr><td class="">Git</td><td class="num">1,384</td><td class="num">13.84%</td></tr></tbody></table></div>
+<h2>Co-occurrence</h2>
+<p>For each posting, every unordered pair among matched skills is counted once. The output reports pair count and Jaccard similarity: <code>intersection / (A + B − intersection)</code>. Co-occurrence indicates joint mention, not causality or a required learning sequence.</p>
+<h2>Role categories</h2>
+<p>Role categories use title patterns and are assigned in a fixed first-match order. Comparisons are emphasized only where <strong>n ≥ 100</strong>; smaller groups remain visible but are labeled descriptive.</p>
+<div class="aici-table"><table><thead><tr><th class="">Role category</th><th class="num">n</th><th class="">Comparison support</th></tr></thead><tbody><tr><td class="">Other AI-related</td><td class="num">3,471</td><td class="">yes</td></tr><tr><td class="">Data / platform engineering</td><td class="num">2,529</td><td class="">yes</td></tr><tr><td class="">AI product / program</td><td class="num">987</td><td class="">yes</td></tr><tr><td class="">AI/ML engineering</td><td class="num">943</td><td class="">yes</td></tr><tr><td class="">Data science</td><td class="num">588</td><td class="">yes</td></tr><tr><td class="">Computer vision / robotics</td><td class="num">549</td><td class="">yes</td></tr><tr><td class="">Research</td><td class="num">501</td><td class="">yes</td></tr><tr><td class="">Generative AI / LLM</td><td class="num">351</td><td class="">yes</td></tr><tr><td class="">AI governance / risk</td><td class="num">70</td><td class="">no—descriptive only</td></tr><tr><td class="">NLP / speech</td><td class="num">11</td><td class="">no—descriptive only</td></tr></tbody></table></div>
+<h2>Stanford historical verification</h2>
+<p>The <code>stanford_ai_index_2026_verified_figures.csv</code> file transcribes labeled values from primary-source Figures 4.4.4–4.4.8. Examples: Python appeared in 258,674 U.S. AI postings in 2025; generative AI in 138,188; large language modeling in 38,526; prompt engineering in 22,227; RAG in 12,609; agentic AI in 16,541; and AI agents in 15,217. Stanford notes that a single posting can list multiple skills and that historical counts may change with Lightcast revisions.</p>
+<h2>Limitations</h2>
+<ul><li>Snapshot, not census: visibility depends on sources covered by Stapply's 102 ATS/job-board feeds.</li><li>Open-posting bias: the sample excludes jobs not online and postings already closed.</li><li>Time ambiguity: <code>posted_at</code> quality varies by source; some boards omit or refresh dates.</li><li>Coverage bias: a stable hash sample is reproducible for the snapshot but not weighted to the U.S. occupational distribution.</li><li>Text matching: false positives and false negatives remain; “communication” is conservative and only captures explicit phrases.</li><li>Role assignment: titles are heterogeneous; “Other AI-related” is retained instead of forcing uncertain classifications.</li><li>No inference to 2027 demand: guidance extrapolates cautiously from observed 2025–2026 postings and verified 2025 historical benchmarks.</li><li>Historical non-comparability: Stanford/Lightcast percentages use different universes and denominators from this study.</li></ul>
+<h2>Reproduction</h2>
+<p>Install Python 3.12+ and DuckDB, then run:</p>
+<pre><code>python -m pip install duckdb
+python source\collect_and_analyze.py
+python source\build_deliverables.py</code></pre>
+<p>The upstream snapshot is refreshed daily; rerunning later may produce different results even with identical code. Preserve the generated compressed raw sample for exact replication.</p>
+      </article>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="/" class="footer__mark">GT</a>
+        <p class="footer__tagline">AI strategy, course design, and EdTech transformation.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Site">
+        <div class="footer__col">
+          <h3>Work</h3>
+          <a href="/#work">Selected work</a>
+          <a href="/portfolio">Portfolio</a>
+          <a href="/labs">Labs</a>
+          <a href="/record/">The Record</a>
+        </div>
+        <div class="footer__col">
+          <h3>Writing</h3>
+          <a href="/#books">Books</a>
+          <a href="/#fiction">Fiction</a>
+          <a href="/hosted-cognition/">Hosted Cognition</a>
+          <a href="/art-of-human-centered-ai/">Human-Centered AI</a>
+          <a href="/ai-and-education/">AI &amp; Education</a>
+        </div>
+        <div class="footer__col">
+          <h3>About</h3>
+          <a href="/#about">Bio</a>
+          <a href="/#track">CV</a>
+          <a href="/#insights">Insights</a>
+          <a href="/ai-career-index/">AI Career Index</a>
+          <a href="/#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container">
+      <p>© <span id="year">2026</span> Goran Trajkovski.
+        <a href="/">gorantrajkovski.com</a> ·
+        <a href="/privacy">Privacy</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="/js/main.js?v=20"></script>
+  <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "342b1e229123451f9c2d370929703f52"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

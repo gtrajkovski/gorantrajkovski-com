@@ -1,0 +1,44 @@
+skill,count,percent
+Machine learning,4786,47.86
+Python,4650,46.5
+Large language models,3442,34.42
+APIs,3094,30.94
+AI agents,2848,28.48
+Communication,2634,26.34
+Artificial intelligence,2573,25.73
+AWS,2448,24.48
+SQL,2239,22.39
+Generative AI,1967,19.67
+CI/CD,1853,18.53
+Azure,1750,17.5
+Cloud,1705,17.05
+JavaScript/TypeScript,1409,14.09
+Git,1384,13.84
+Kubernetes,1358,13.58
+RAG,1292,12.92
+Google Cloud,1253,12.53
+Java,1155,11.55
+Data analysis,1146,11.46
+Docker,1062,10.62
+PyTorch,1049,10.49
+Experimentation,1044,10.44
+Statistics,937,9.37
+Mathematics,933,9.33
+Project management,882,8.82
+Responsible AI,877,8.77
+Model evaluation,848,8.48
+Deep learning,717,7.17
+Computer vision,673,6.73
+Prompt engineering,669,6.69
+Fine-tuning,663,6.63
+Databricks,655,6.55
+Spark,650,6.5
+NLP,632,6.32
+TensorFlow,614,6.14
+MLOps,590,5.9
+AI governance,588,5.88
+LangChain/LangGraph,562,5.62
+Snowflake,541,5.41
+Vector databases,470,4.7
+Hugging Face,314,3.14
+C++,19,0.19

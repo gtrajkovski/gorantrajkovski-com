@@ -1,0 +1,18 @@
+series,skill,year,count,share_percent,denominator,primary_source_figure
+specialized_skill,Python,2025,258674,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,Computer science,2025,257127,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,Scalability,2025,197744,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,Automation,2025,190758,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,Workflow management,2025,186325,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,Data analysis,2025,170396,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,SQL,2025,151191,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,Project management,2025,149865,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,Data science,2025,142120,,AI postings,AI Index 2026 Fig. 4.4.4
+specialized_skill,Amazon Web Services,2025,142037,,AI postings,AI Index 2026 Fig. 4.4.4
+genai_skill,Generative artificial intelligence,2025,138188,62.62,AI postings,AI Index 2026 Figs. 4.4.5–4.4.6
+genai_skill,Large language modeling,2025,38526,17.46,AI postings,AI Index 2026 Figs. 4.4.5–4.4.6
+genai_skill,Prompt engineering,2025,22227,10.07,AI postings,AI Index 2026 Figs. 4.4.5–4.4.6
+genai_skill,Retrieval augmented generation,2025,12609,5.71,AI postings,AI Index 2026 Figs. 4.4.5–4.4.6
+agent_skill,Agentic AI,2025,16541,18.9,agent-skill AI postings,AI Index 2026 Figs. 4.4.7–4.4.8
+agent_skill,AI agents,2025,15217,17.39,agent-skill AI postings,AI Index 2026 Figs. 4.4.7–4.4.8
+agent_skill,LangGraph,2025,4294,4.91,agent-skill AI postings,AI Index 2026 Figs. 4.4.7–4.4.8
