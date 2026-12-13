@@ -82,3 +82,9 @@
   .aici-bar { grid-template-columns: 120px 1fr 54px; font-size: 13px; gap: 10px; }
   .aici-select select { min-width: 0; width: 100%; }
 }
+
+/* .hero__inner resets the container's side padding; restore it where the
+   centred 1100px box no longer leaves a margin (tablet and phone). */
+@media (max-width: 1240px) {
+  .aici-hero .hero__inner { width: 100%; padding-left: var(--gutter); padding-right: var(--gutter); }
+}
