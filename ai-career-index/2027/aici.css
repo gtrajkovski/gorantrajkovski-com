@@ -1,0 +1,84 @@
+/* AI Career Index 2027 — page styles layered on /css/style.css tokens. */
+.aici-hero { padding-bottom: clamp(48px, 7vw, 80px); }
+.aici-subnav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; font-family: var(--font-mono); font-size: 13px; }
+.aici-subnav a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); text-decoration: none; transition: border-color .2s var(--t), color .2s var(--t); }
+.aici-subnav a:hover { border-color: var(--accent); color: var(--accent); }
+.aici-subnav a[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+
+.aici-section .section__head { margin-bottom: clamp(28px, 4vw, 48px); }
+.aici-section .section__lede a { color: var(--accent); }
+.aici-metrics-wrap { padding: 0 0 clamp(24px, 4vw, 40px); }
+.aici-metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.aici-metrics > div { background: var(--paper-2); padding: 26px 24px; }
+.aici-metrics b { display: block; font-family: var(--serif); font-size: clamp(26px, 3vw, 36px); font-weight: 600; color: var(--ink); line-height: 1.1; }
+.aici-metrics span { display: block; margin-top: 6px; color: var(--muted); font-size: 14px; }
+
+.aici-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
+.aici-select { font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); display: flex; flex-direction: column; gap: 8px; margin-bottom: clamp(28px, 4vw, 48px); }
+.aici-select select { font: 15px var(--sans); text-transform: none; letter-spacing: 0; color: var(--ink); background: var(--paper); border: 1px solid var(--rule-strong); border-radius: var(--radius-sm); padding: 10px 12px; min-width: 280px; }
+
+.aici-bars { display: grid; gap: 12px; }
+.aici-bar { display: grid; grid-template-columns: 220px 1fr 64px; align-items: center; gap: 16px; font-family: var(--sans); font-size: 15px; color: var(--ink); }
+.aici-bar__track { height: 14px; background: var(--paper-3); border-radius: 999px; overflow: hidden; }
+.aici-bar__fill { height: 100%; background: var(--accent); border-radius: 999px; transition: width .4s var(--t); }
+.aici-bar__value { text-align: right; font-family: var(--font-mono); font-weight: 600; font-size: 14px; }
+
+.aici-pairs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.aici-pair { display: flex; justify-content: space-between; gap: 16px; padding: 16px 18px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); font-family: var(--sans); color: var(--ink-2); }
+.aici-pair b { font-family: var(--font-mono); color: var(--accent); }
+
+.aici-roles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.aici-role { padding: 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2); }
+.aici-role h3 { font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--ink); margin: 0; }
+.aici-role small { color: var(--muted); font-family: var(--font-mono); font-size: 12px; }
+.aici-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.aici-tags span { background: var(--accent-bg); color: var(--accent-deep); padding: 4px 9px; border-radius: 6px; font-family: var(--sans); font-size: 13px; }
+
+.aici-layers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.aici-layers > div { padding: 24px; border-top: 2px solid var(--accent); background: var(--paper); border-radius: 0 0 var(--radius-sm) var(--radius-sm); }
+.aici-layers span { font-family: var(--font-mono); color: var(--accent); font-size: 13px; }
+.aici-layers h3 { font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--ink); margin: 8px 0; }
+.aici-layers p { color: var(--ink-2); margin: 0; }
+
+.aici-method { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.aici-method p { margin: 0; padding: 22px; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--radius-sm); color: var(--ink-2); }
+.aici-method b { color: var(--ink); }
+
+.aici-prose { max-width: 820px; font-family: var(--serif); font-size: 18px; line-height: 1.65; color: var(--ink-2); }
+.aici-prose h2 { font-family: var(--serif); font-size: clamp(26px, 3vw, 34px); font-weight: 600; color: var(--ink); margin: 1.8em 0 .5em; }
+.aici-prose h2:first-child { margin-top: 0; }
+.aici-prose h3 { font-size: 22px; color: var(--ink); margin: 1.4em 0 .4em; }
+.aici-prose p, .aici-prose ul, .aici-prose ol { margin: 0 0 1em; }
+.aici-prose li { margin-bottom: .4em; }
+.aici-prose strong { color: var(--ink); }
+.aici-prose a { color: var(--accent); word-break: break-word; }
+.aici-prose code { font-family: var(--font-mono); font-size: .82em; background: var(--paper-3); padding: 1px 6px; border-radius: 4px; }
+.aici-prose pre { background: var(--bg-invert); color: var(--text-invert); padding: 18px; border-radius: var(--radius-sm); overflow-x: auto; }
+.aici-prose pre code { background: none; padding: 0; color: inherit; }
+.aici-table { overflow-x: auto; margin: 0 0 1.4em; }
+.aici-table table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 15px; }
+.aici-table th, .aici-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+.aici-table th { color: var(--ink); font-weight: 600; border-bottom-color: var(--rule-strong); }
+.aici-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.aici-files { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.aici-file { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper-2); text-decoration: none; transition: border-color .2s var(--t); }
+.aici-file:hover { border-color: var(--accent); }
+.aici-file__name { font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--ink); }
+.aici-file__note { color: var(--ink-2); font-size: 15px; }
+.aici-file__meta { font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+.aici-footnote { margin-top: 24px; color: var(--muted); max-width: 720px; }
+.aici-footnote a { color: var(--accent); }
+.aici-info { display: grid; grid-template-columns: 1fr minmax(240px, 380px); gap: 48px; align-items: start; }
+.aici-info img { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: var(--shadow-md); }
+
+@media (max-width: 900px) {
+  .aici-metrics, .aici-layers { grid-template-columns: repeat(2, 1fr); }
+  .aici-pairs, .aici-roles, .aici-method, .aici-files, .aici-info { grid-template-columns: 1fr; }
+  .aici-head { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 560px) {
+  .aici-metrics, .aici-layers { grid-template-columns: 1fr; }
+  .aici-bar { grid-template-columns: 120px 1fr 54px; font-size: 13px; gap: 10px; }
+  .aici-select select { min-width: 0; width: 100%; }
+}
