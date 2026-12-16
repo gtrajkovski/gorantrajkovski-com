@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skopje / Скопје · Vardar river flight</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css?v=2">
+</head>
+<body data-mode="intro">
+<canvas id="city" aria-label="Interactive model of central Skopje"></canvas>
+<header><button id="home" aria-label="Skopje home"><span class="arches" aria-hidden="true">∩∩∩</span> Skopje <em>/</em> Скопје</button><div class="header-right"><span id="country">North Macedonia</span><button id="lang" aria-label="Switch language">МК</button></div></header>
+<main>
+<section id="intro"><div class="rule"></div><p class="eyebrow" id="kicker">City in miniature</p><h1 id="title">Skopje</h1><p id="dek">A flight along the Vardar, from Macedonia Square to the walls of Kale.</p><button id="start">Begin flight →</button></section>
+<section id="tour"><p class="eyebrow" id="counter">01 / 05</p><h2 id="stop-title">Macedonia Square</h2><button hidden id="lane" style="padding:6px 0 0;text-decoration:underline">Enter Kujundžiska</button><div id="bridge-links" hidden style="margin-top:6px;font-size:12px;pointer-events:auto"><a href="?view=museum-bridge">Museum bridge</a> · <a href="?view=stone-walk">Stone walkway</a> · <a href="?view=bridge">Arches</a> · <a href="?view=bridge-side">Side view</a></div></section>
+<p id="hint"></p>
+</main>
+<nav aria-label="Tour controls"><button id="play" aria-label="Play or pause flight">▶</button><input type="range" id="progress" aria-label="Flight position" min="0" max="45" step=".05" value="0"><span id="clock">0:00 / 0:45</span><div class="actions"><button id="audio">♫ Sound ○</button><button id="free">Explore</button></div></nav>
+<footer><a id="credits" href="PROVENANCE.md" target="_blank">Data &amp; credits</a><a href="https://cloudless.eox.at" target="_blank">Sentinel-2 cloudless by EOX · Copernicus 2016–17</a><a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap contributors</a></footer>
+<div id="loading">Loading Skopje / Скопје…</div>
+<script src="vendor/three.min.js"></script><script src="riverfront.js?v=3"></script><script src="architecture.js?v=3"></script><script src="bridge-landmarks.js?v=1"></script><script src="crossings.js?v=6"></script><script src="fortress.js?v=4"></script><script src="bazaar.js?v=1"></script><script src="landscape.js?v=6"></script><script src="main.js?v=6"></script>
+</body></html>
