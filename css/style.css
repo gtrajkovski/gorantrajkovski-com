@@ -1782,6 +1782,8 @@ body, .nav, .service, .case, .portfolio-card, .contact-card, .artifact, .speakin
 :root[data-theme="dark"] .tone-plazma   { --tone: #D9A57B; }
 .tone-skopje   { --tone: #1F5F8B; }
 :root[data-theme="dark"] .tone-skopje   { --tone: #84BEE6; }
+.tone-vardar { --tone: #0F7C86; }
+:root[data-theme="dark"] .tone-vardar { --tone: #70E4EE; }
 .tone-walk     { --tone: #A34A12; }
 :root[data-theme="dark"] .tone-walk     { --tone: #F2A35E; }
 .tone-industry { --tone: #4A5D6B; }
