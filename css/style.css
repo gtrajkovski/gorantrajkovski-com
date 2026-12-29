@@ -1796,6 +1796,8 @@ body, .nav, .service, .case, .portfolio-card, .contact-card, .artifact, .speakin
 :root[data-theme="dark"] .tone-half { --tone: #F38BC8; }
 .tone-rhythm { --tone: #B8261B; }
 :root[data-theme="dark"] .tone-rhythm { --tone: #FF8E78; }
+.tone-calendar { --tone: #8A2A58; }
+:root[data-theme="dark"] .tone-calendar { --tone: #FFB52E; }
 .tone-christmas { --tone: #1E6B4F; }
 :root[data-theme="dark"] .tone-christmas { --tone: #8FF5CB; }
 .tone-global-ai { --tone: #0F6E73; }
