@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Seven-Eight — Tap the Rhythms of Macedonian Music</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#b3132b">
+<meta name="description" content="Listen to the 7/8, 9/8 and 11/8 rhythms of Macedonian music, tap along on a turning drum, and see why these uneven patterns are as even as they can be. In English and Macedonian.">
+<meta name="author" content="Goran Trajkovski">
+<link rel="canonical" href="https://gorantrajkovski.com/seven-eight/">
+<meta property="og:title" content="Seven-Eight — Tap the Rhythms of Macedonian Music">
+<meta property="og:description" content="Listen to the 7/8, 9/8 and 11/8 rhythms of Macedonian music, tap along on a turning drum, and see why these uneven patterns are as even as they can be. In English and Macedonian.">
+<meta property="og:url" content="https://gorantrajkovski.com/seven-eight/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Goran Trajkovski">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Seven-Eight — Tap the Rhythms of Macedonian Music">
+<meta name="twitter:description" content="Listen to the 7/8, 9/8 and 11/8 rhythms of Macedonian music, tap along on a turning drum, and see why these uneven patterns are as even as they can be. In English and Macedonian.">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700&family=Unbounded:wght@600;800&display=swap">
+<style>
+:root{--red:#b3132b;--deep:#8a0c1f;--ink:#170d0e;--skin:#fdf3e1;--gold:#ffc93c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:only light;background:var(--red);color:#fff;font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.d{font-family:Unbounded,"Arial Black",sans-serif;font-weight:800;line-height:1.08;margin:0}
+h2{font-size:clamp(26px,3.6vw,42px);max-width:22ch;text-wrap:balance}p{margin:0;max-width:64ch}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+button{font:600 16px/1.2 "Golos Text",system-ui,sans-serif;min-height:44px;padding:8px 16px;border:2px solid currentColor;border-radius:6px;background:none;color:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}a{color:inherit}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#top{padding:clamp(18px,2.5vw,32px) max(5vw,16px) clamp(28px,4vw,56px)}
+#hero{display:grid;gap:14px clamp(24px,5vw,72px);grid-template-columns:minmax(0,1fr)}
+h1{font-size:clamp(34px,5vw,52px)}#hd{display:flex;justify-content:space-between;align-items:start;gap:16px}
+#hd p{margin-top:10px;font-size:18px;max-width:40ch}
+#pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#pick button{font:800 clamp(18px,3vw,24px)/1 Unbounded,sans-serif;padding:12px 4px}
+#pick small{display:block;font:600 14px/1.3 "Golos Text",sans-serif;margin-top:6px}
+[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff!important}
+#drum{width:100%;max-width:560px;margin:auto;display:block;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#bar{display:flex;gap:4px}#bar div{height:52px;background:var(--deep);border-radius:4px;display:grid;place-items:center;font-weight:700;font-size:15px}
+#bar .on{background:var(--gold);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#play{background:var(--ink);border-color:var(--ink);color:#fff;flex:1 1 140px;font-size:18px;min-height:54px}
+#tap{background:var(--gold);border-color:var(--gold);color:var(--ink);flex:1 1 140px;font-size:18px;min-height:54px}
+label.t{display:grid;gap:4px;font-weight:600}input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--gold)}
+label.c{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}input[type=checkbox]{width:22px;height:22px;accent-color:var(--gold);flex:none}
+#score{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border-top:2px solid #ffffff55;padding-top:12px}
+#score b{display:block;font:800 clamp(22px,3vw,30px)/1.1 Unbounded,sans-serif;white-space:nowrap}#score span{font-size:14px}
+#msg{min-height:3.1em;font-weight:600}
+#side{display:grid;gap:14px;align-content:center}
+@media(min-width:900px){#hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#wheel{grid-row:1/3;align-self:center}#hd{align-self:end}#side{align-content:start}}
+</style>
+<header id="top"><div class="in" id="hero">
+<div id="hd"><div><h1 data-i="title">Seven-Eight</h1><p data-i="sub">Tap along to the uneven rhythms of Macedonian music. Strike when a dividing line passes under the mallet.</p></div><button id="lang" lang="mk">МК</button></div>
+<div id="wheel"><svg id="drum" viewBox="0 0 440 440" role="img" aria-label="Rotating drum"></svg></div>
+<div id="side">
+<div id="pick"></div>
+<div id="bar" aria-hidden="true"></div>
+<div class="row"><button id="play">Play</button><button id="tap" data-i="tap">Tap</button></div>
+<div id="score"><div><b id="s1">–</b><span data-i="s1">strokes hit, last bar</span></div><div><b id="s2">–</b><span data-i="s2">average timing</span></div><div><b id="s3">0</b><span data-i="s3">clean bars in a row</span></div></div>
+<p id="msg" aria-live="polite"></p>
+<label class="t"><span><span data-i="tempo">Speed</span>: <span id="tv"></span></span><input type="range" id="tempo" min="120" max="480" step="10" value="230"></label>
+<label class="c"><input type="checkbox" id="quiet"><span data-i="quiet">Silence the drum every other bar</span></label>
+</div></div></header>
+
+<style>
+#odd{background:#fff;color:var(--ink)}
+.pair{display:grid;grid-template-columns:64px minmax(0,1fr) 112px;gap:8px 14px;align-items:center;margin-top:28px}
+.pair .d{font-size:22px}.bl{display:flex;gap:4px;height:54px}.bl i{background:var(--ink);color:#fff;border-radius:4px;display:grid;place-items:center;font-style:normal;font-weight:700}
+.bl i.l{background:var(--red)}.bl u{flex:1;text-decoration:none}.pair button{padding:8px 6px}
+#odd p{margin-top:16px}@media(max-width:520px){.pair{grid-template-columns:52px minmax(0,1fr) 88px;gap:8px}.pair .d{font-size:17px}.pair button{font-size:15px}}
+</style>
+<section class="band" id="odd"><div class="in"><h2 data-i="h2a">Take an even bar and add one pulse</h2>
+<p data-i="pa">Every step is made of two quick pulses, except one step that is made of three. That single extra pulse is the lift that dancers feel and newcomers trip over. Listen to the even bar, then to its neighbor.</p>
+<div id="pairs"></div></div></section>
+
+<style>
+#four{background:var(--ink)}#fg{display:grid;gap:20px clamp(24px,4vw,56px);margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:center}
+#four p{margin-top:16px}#fg svg{width:100%;max-width:400px;margin:auto;display:block}#fg h3{font-size:17px;margin:0 0 6px;text-align:center}
+#ev{display:grid;gap:10px}#ev b{font:800 clamp(44px,6vw,68px)/1 Unbounded,sans-serif;color:var(--gold)}#mt{height:18px;background:#ffffff2b;border-radius:3px;position:relative}
+#mf{height:100%;background:var(--gold);border-radius:3px}#mx{position:absolute;top:-6px;bottom:-6px;width:3px;background:#fff}.ps{cursor:pointer}
+#vt{min-height:4.8em}
+</style>
+<section class="band" id="four"><div class="in"><h2 data-i="h2b">The most even way to be uneven</h2>
+<p data-i="pb">Eleven pulses cannot be shared equally among five strokes. So how close can a rhythm get? Give every stroke an arrow. Its direction is the position of the stroke in the bar, multiplied by the number of strokes. Equal spacing would send every arrow the same way, so the longer the chain reaches, the more even the rhythm. This is one coefficient of a discrete Fourier transform.</p>
+<div class="row" id="fp" style="margin-top:22px"></div>
+<div id="fg"><div><h3 data-i="fa">Tap the pulses to move the strokes</h3><svg id="neck" viewBox="0 0 320 320"></svg></div>
+<div><h3 data-i="fb">The arrows, end to end</h3><svg id="chain" viewBox="0 0 320 320" role="img"></svg></div>
+<div id="ev"><span data-i="evn">Evenness, out of 100</span><b id="ec"></b><div id="mt"><div id="mf"></div><div id="mx"></div></div><p id="vt" aria-live="polite" style="margin:0"></p>
+<div class="row"><button id="b1" data-i="b1">Traditional</button><button id="b2" data-i="b2">Bunched up</button><button id="b3" data-i="b3">Random</button></div></div></div>
+<p data-i="pc">Start any of the three traditional patterns on a different step and its score does not change. Among all patterns with the same number of strokes, only those rotations reach the top.</p></div></section>
+
+<style>
+#hear{background:var(--red)}#tri{display:grid;gap:28px 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));margin-top:26px}#tri .d{font-size:30px;margin-bottom:8px}
+#real{background:#fff;color:var(--ink)}.m{display:grid;gap:6px;margin-top:20px}.m .bl i{font-size:16px}#real p{margin-top:16px}
+footer{background:var(--ink);font-size:15px}footer li{margin:0 0 10px;overflow-wrap:anywhere}footer ul{padding-left:1.1em;max-width:90ch}footer h2{font-size:20px}
+</style>
+<section class="band" id="hear"><div class="in"><h2 data-i="h2c">Where you hear them</h2><div id="tri">
+<div><div class="d">7/8</div><p data-i="t7">Slow, quick, quick. This is the pulse of the lesnoto line dance and of the song “Jovano, Jovanke.”</p></div>
+<div><div class="d">9/8</div><p data-i="t9">Quick, quick, quick, slow. A common meter of Macedonian dance songs, and a relative of the Turkish <i>aksak</i>.</p></div>
+<div><div class="d">11/8</div><p data-i="t11">Quick, quick, slow, quick, quick. This is Ovčepolsko oro, a circle dance from around Sveti Nikole in the Ovče Pole plain.</p></div></div></div></section>
+<section class="band" id="real"><div class="in"><h2 data-i="h2d">Real musicians bend the wheel</h2>
+<p data-i="pd">The drum above keeps perfect time. People do not. When a researcher timed two 7/8 dance songs from the Pirin part of Macedonia, neither matched the 3:2:2 on paper, and the last step ran a little longer than the middle one. Figures are each step’s share of the bar, in percent.</p><div id="meas"></div></div></section>
+<footer class="band"><div class="in"><h2 data-i="src">Sources</h2><ul>
+<li>Bernacki, N. (2023). Microtiming analysis of two dance-songs from the Pirin-Macedonia region of Bulgaria. <i>Konservatoryum – Conservatorium, 10</i>(Suppl. 1), S76–S86. <a href="https://doi.org/10.26650/CONS2023-1245746">https://doi.org/10.26650/CONS2023-1245746</a></li>
+<li>Bugariska, B. (1999, June 1). Macedonian traditional vocalsinging. <i>Blesok, 9</i>. <a href="https://blesok.mk/en/sound/reviews-sound/macedonian-traditional-vocalsinging-09/2/">https://blesok.mk/en/sound/reviews-sound/macedonian-traditional-vocalsinging-09/2/</a></li>
+<li>Demaine, E. D., Gomez-Martin, F., Meijer, H., Rappaport, D., Taslakian, P., Toussaint, G. T., Winograd, T., &amp; Wood, D. R. (2009). The distance geometry of music. <i>Computational Geometry, 42</i>(5), 429–454. <a href="https://arxiv.org/abs/0705.4085">https://arxiv.org/abs/0705.4085</a></li>
+<li>Fort Collins Folk Dancers. (2024). <i>Ovčepolsko oro</i>. <a href="https://www.fortcollinsfolkdance.org/?p=5761">https://www.fortcollinsfolkdance.org/?p=5761</a></li>
+<li>Oakes, D. (2018). <i>Ovčepolsko oro</i> [Dance notes]. <a href="https://socalfolkdance.org/syllabi/syllabus_instructor_oakes_2018/Ovcepolsko_oro_Macedonian.pdf">https://socalfolkdance.org/syllabi/syllabus_instructor_oakes_2018/Ovcepolsko_oro_Macedonian.pdf</a></li>
+<li>Toussaint, G. (2005). The Euclidean algorithm generates traditional musical rhythms. In <i>Proceedings of BRIDGES: Mathematical connections in art, music, and science</i> (pp. 47–56). <a href="https://cgm.cs.mcgill.ca/~godfried/publications/banff.pdf">https://cgm.cs.mcgill.ca/~godfried/publications/banff.pdf</a></li>
+<li>Wikipedia contributors. (n.d.). <i>Lesnoto</i>; <i>Septuple meter</i>. <a href="https://en.wikipedia.org/wiki/Lesnoto">https://en.wikipedia.org/wiki/Lesnoto</a>; <a href="https://en.wikipedia.org/wiki/Septuple_meter">https://en.wikipedia.org/wiki/Septuple_meter</a></li>
+</ul><p><span data-i="snd">Drum sounds are synthesized in your browser.</span> <span data-i="by">An interactive by Goran Trajkovski</span> · <a href="https://gorantrajkovski.com">gorantrajkovski.com</a></p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),TAU=Math.PI*2,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const MK={title:'Седум осмини',sub:'Тапкајте во нерамните ритми на македонската музика. Удрете кога линијата меѓу два чекора ќе помине под маљето.',tap:'Удри',s1:'погодени удари, последен такт',s2:'просечна точност',s3:'чисти тактови по ред',tempo:'Брзина',quiet:'Тапанот молчи во секој втор такт',
+h2a:'Земете рамен такт и додадете една осмина',pa:'Секој чекор има две осмини, освен еден, кој има три. Таа една дополнителна осмина е полетот што го чувствуваат играорците, а на кој се сопнуваат почетниците. Слушнете го рамниот такт, па неговиот сосед.',
+h2b:'Најрамномерниот начин да се биде нерамномерен',pb:'Единаесет осмини не можат подеднакво да се поделат на пет удари. Колку блиску може да дојде еден ритам? Дајте му стрелка на секој удар. Нејзината насока е местото на ударот во тактот, помножено со бројот на удари. При еднакви растојанија сите стрелки би гледале на иста страна, па колку подалеку стигнува низата, толку порамномерен е ритамот. Ова е еден коефициент на дискретната Фуриеова трансформација.',
+fa:'Допрете ги точките за да ги поместите ударите',fb:'Стрелките, една по друга',evn:'Рамномерност, од 100',b1:'Традиционален',b2:'Збиен',b3:'Случаен',pc:'Почнете кој било од трите традиционални ритми од друг чекор и резултатот не се менува. Меѓу сите ритми со ист број удари, само тие ротации го достигнуваат врвот.',
+h2c:'Каде се слушаат',t7:'Бавно, брзо, брзо. Ова е ритамот на лесното оро и на песната „Јовано, Јованке“.',t9:'Брзо, брзо, брзо, бавно. Чест ритам во македонските ороводни песни, роднина на турскиот <i>аксак</i>.',t11:'Брзо, брзо, бавно, брзо, брзо. Ова е Овчеполското оро, од околината на Свети Николе.',
+h2d:'Вистинските музичари го виткаат тркалото',pd:'Тапанот погоре е совршено точен. Луѓето не се. Кога еден истражувач измерил две песни во 7/8 од Пиринска Македонија, ниедна не се совпаднала со 3:2:2 од нотите, а последниот чекор бил малку подолг од средниот. Бројките се дел од тактот, во проценти.',src:'Извори',by:'Интерактивна страница од Горан Трајковски',snd:'Звуците на тапанот се создаваат во вашиот прелистувач.'};
+const EN={};document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.innerHTML);
+let mk=false;const L=(a,b)=>mk?b:a;
+const P={6:[2,2,2],7:[3,2,2],8:[2,2,2,2],9:[2,2,2,3],10:[2,2,2,2,2],11:[2,2,3,2,2]};
+const sig=n=>n+'/8',starts=g=>g.map((_,i)=>g.slice(0,i).reduce((a,b)=>a+b,0));
+let n=7,g=P[7],on=starts(g),ac=null,master,noise,playing=false,t0=0,dur=60/230,next=0,taps=[],bar=-1,streak=0,lit=-1,wheel;
+/* drum picture */
+const pt=(r,a)=>[220+r*Math.sin(a),226-r*Math.cos(a)].map(v=>v.toFixed(1)).join(' ');
+function build(){let lace='',w='',d='';for(let i=0;i<24;i++){const a=i*TAU/24;lace+=`M${pt(199,a)}L${pt(178,a+TAU/48)}L${pt(199,a+TAU/24)}`}
+ on.forEach((s,i)=>{const a=s*TAU/n,b=(s+g[i])*TAU/n,m=(a+b)/2,l=g[i]==3;
+  w+=`<path data-w="${i}" d="M220 226L${pt(164,a)}A164 164 0 0 1 ${pt(164,b)}Z" fill="${l?'#b3132b':i%2?'#fdf3e1':'#f3dfbd'}" stroke="#170d0e" stroke-width="3"/><text transform="translate(${pt(98,m)}) rotate(${m*360/TAU})" text-anchor="middle" dominant-baseline="central" font-family="Unbounded,sans-serif" font-weight="800" font-size="${l?62:44}" fill="${l?'#fff':'#170d0e'}">${g[i]}</text>`});
+ for(let i=0;i<n;i++){const s=on.includes(i);d+=`<circle cx="${pt(148,i*TAU/n).split(' ')[0]}" cy="${pt(148,i*TAU/n).split(' ')[1]}" r="${s?10:5}" fill="${s?'#170d0e':'#8a6a4a'}"/>`}
+ $('drum').innerHTML=`<circle cx="220" cy="232" r="206" fill="#6d0817"/><circle cx="220" cy="226" r="206" fill="#170d0e"/><g id="wh"><path d="${lace}" fill="none" stroke="#fdf3e1" stroke-width="3" stroke-linejoin="round"/><circle cx="220" cy="226" r="170" fill="#fdf3e1"/>${w}${d}<circle cx="220" cy="226" r="16" fill="#170d0e"/><g id="dots"></g></g><g id="mal"><path d="M214 4L226 4L224 46L216 46Z" fill="#c98a45"/><ellipse cx="220" cy="54" rx="17" ry="14" fill="#ffc93c" stroke="#170d0e" stroke-width="3"/></g>`;
+ wheel=$('wh');$('bar').innerHTML=g.map(x=>`<div style="flex:${x}">${x==3?L('slow','бавно'):L('quick','брзо')}</div>`).join('');
+ document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==n));pairLabels()}
+/* sound */
+function audio(){if(!ac){ac=new(window.AudioContext||webkitAudioContext)();master=ac.createDynamicsCompressor();master.connect(ac.destination);noise=ac.createBuffer(1,ac.sampleRate*.2,ac.sampleRate);const c=noise.getChannelData(0);for(let i=0;i<c.length;i++)c[i]=Math.random()*2-1}ac.resume()}
+function hit(t,f0,vol,len){const o=ac.createOscillator(),v=ac.createGain();o.frequency.setValueAtTime(f0*2.1,t);o.frequency.exponentialRampToValueAtTime(f0,t+.06);v.gain.setValueAtTime(vol,t);v.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(v).connect(master);o.start(t);o.stop(t+len)}
+function stick(t,freq,vol,len){const s=ac.createBufferSource(),f=ac.createBiquadFilter(),v=ac.createGain();s.buffer=noise;f.type='bandpass';f.frequency.value=freq;v.gain.setValueAtTime(vol,t);v.gain.exponentialRampToValueAtTime(.001,t+len);s.connect(f).connect(v).connect(master);s.start(t);s.stop(t+len)}
+function stroke(i,t){const p=i%n,k=on.indexOf(p);if($('quiet').checked&&Math.floor(i/n)%2==1)return;
+ if(k<0)return stick(t,3800,.16,.05);if(k==0){hit(t,62,1,.38);stick(t,900,.5,.05)}else{hit(t,g[k]==3?74:98,g[k]==3?.85:.55,.24);stick(t,1500,.4,.05)}}
+let silent=false,c0=0,w0=0,turn=0;const now=()=>silent?performance.now()/1000:ac.currentTime,heard=()=>now()-(silent?0:ac.outputLatency||0),phase=()=>(heard()-t0)/dur;
+function start(){audio();silent=false;c0=ac.currentTime;w0=performance.now();t0=c0+.15;next=0;taps=[];bar=-1;streak=0;playing=true;$('dots').innerHTML='';score();say(L('Listen for a bar or two, then tap the drum, the Tap button, or the space bar.','Слушнете еден-два такта, па удирајте по тапанот, на копчето „Удри“ или со тастерот за празно место.'));labels();requestAnimationFrame(frame)}
+function stop(){playing=false;labels();lit=-1;document.querySelectorAll('#bar div').forEach(e=>e.className='')}
+setInterval(()=>{if(!playing||silent)return;while(t0+next*dur<ac.currentTime+.12){const t=t0+next*dur;if(t>ac.currentTime-.02)stroke(next,Math.max(t,ac.currentTime));next++}},25);
+function choose(k){const was=playing;stop();n=k;g=P[k];on=starts(g);build();if(was)start()}
+/* tapping */
+function tap(){if(!playing){start();return}
+ const p=phase();if(p<-.4)return;let best=null;const b=Math.floor(p/n);for(let q=b-1;q<=b+1;q++)on.forEach(s=>{const x=q*n+s;if(best===null||Math.abs(p-x)<Math.abs(p-best))best=x});
+ const e=(p-best)*dur,ok=Math.abs(e)<=Math.min(.09,dur*.42);taps.push({p,x:best,e,ok});
+ const c=document.createElementNS('http://www.w3.org/2000/svg','circle'),[x,y]=pt(188,p/n*TAU).split(' ');c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',9);c.setAttribute('fill',ok?'#ffc93c':'#fff');c.setAttribute('stroke','#170d0e');c.setAttribute('stroke-width',3);$('dots').append(c);while($('dots').childElementCount>n)$('dots').firstChild.remove();
+ $('mal').setAttribute('transform','translate(0 9)');setTimeout(()=>$('mal').removeAttribute('transform'),70)}
+const say=t=>$('msg').textContent=t;
+function score(a){if(!a){$('s1').textContent='–';$('s2').textContent='–';$('s3').textContent='0';return}
+ $('s1').textContent=a.h+'/'+on.length;$('s2').textContent=a.h?(a.m>=0?'+':'−')+Math.abs(Math.round(a.m*1000))+' ms':'–';$('s3').textContent=streak}
+function judge(b){const t=taps.filter(x=>Math.floor(x.x/n)==b);taps=taps.filter(x=>x.x>=b*n);if(!t.length){streak=0;score();return}
+ const good=t.filter(x=>x.ok),h=new Set(good.map(x=>x.x)).size,m=good.reduce((s,x)=>s+x.e,0)/(good.length||1),clean=h==on.length&&t.length==h;streak=clean?streak+1:0;score({h,m});
+ say(clean?(streak==1?L('Clean bar. Do it again.','Чист такт. Уште еднаш.'):streak<4?L('You have it. Keep going.','Го фативте. Само така.'):$('quiet').checked?L('You are holding the rhythm on your own.','Сами го држите ритамот.'):L('Now silence the drum every other bar and see if you can hold it.','Сега нека молчи тапанот во секој втор такт. Ќе го задржите ли ритамот?')):
+ t.length>on.length?L('Too many strokes. Hit only the start of each step.','Премногу удари. Удирајте само на почетокот на секој чекор.'):h<on.length&&good.length==t.length?L('Good timing, but you skipped a step.','Добро темпо, но прескокнавте чекор.'):m>.035?L('A little late. Lean into it.','Малку доцните.'):m<-.035?L('A little early. Give the slow step its third pulse.','Малку брзате. Дајте ѝ време на третата осмина.'):L('Almost. Wait for the slow step.','Замалку. Почекајте го бавниот чекор.'))}
+function frame(){if(!playing)return;const p=phase(),q=((p%n)+n)%n;turn=-p/n*360;wheel.setAttribute('transform',`rotate(${turn} 220 226)`);
+ if(!silent&&ac.currentTime===c0&&performance.now()-w0>700){silent=true;t0=performance.now()/1000+.15;next=0;say(L('Your browser is blocking the sound, so the drum is turning silently.','Прелистувачот го блокира звукот, па тапанот се врти без звук.'))}
+ let k=on.length-1;while(on[k]>q)k--;if(p<0)k=-1;if(k!=lit){lit=k;[...$('bar').children].forEach((e,i)=>e.className=i==k?'on':'')}
+ const b=Math.floor((p-.5)/n);if(b>bar){if(bar>=0)judge(bar);bar=b}requestAnimationFrame(frame)}
+$('drum').onpointerdown=e=>{e.preventDefault();tap()};$('tap').onpointerdown=e=>{e.preventDefault();tap()};$('tap').onclick=e=>{if(!e.detail)tap()};
+$('play').onclick=()=>playing?stop():start();
+addEventListener('click',e=>{if(e.detail&&e.target.closest('button'))e.target.closest('button').blur()});
+addEventListener('keydown',e=>{if(e.repeat||e.code!='Space'||(document.activeElement.closest('button,a,input')&&document.activeElement.type!='range'))return;e.preventDefault();tap()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop()});
+$('tempo').oninput=()=>{const d=60/$('tempo').value;if(playing){const p=(now()-t0)/dur;t0=now()-p*d}dur=d;labels()};
+$('pick').innerHTML=[7,9,11].map(k=>`<button data-n="${k}">${sig(k)}<small>${P[k].join('+')}</small></button>`).join('');$('pick').onclick=e=>{const b=e.target.closest('button');if(b)choose(+b.dataset.n)};
+/* even and odd */
+$('pairs').innerHTML=[[6,7],[8,9],[10,11]].map(p=>`<div class="pair">${p.map((k,i)=>`<div class="d">${sig(k)}</div><div class="bl">${P[k].map(x=>`<i class="${x==3?'l':''}" style="flex:${x}">${x}</i>`).join('')}${i?'':'<u></u>'}</div><button data-n="${k}"></button>`).join('')}</div>`).join('');
+$('pairs').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.n;if(playing&&n==k)return stop();if(n!=k){stop();choose(k)}start()};
+function pairLabels(){document.querySelectorAll('#pairs button').forEach(b=>b.textContent=playing&&b.dataset.n==n?L('Stop','Стоп'):L('Listen','Слушни'))}
+function labels(){$('play').textContent=playing?L('Stop','Стоп'):L('Play','Пушти');$('tv').textContent=$('tempo').value+L(' pulses a minute',' осмини во минута');pairLabels()}
+/* evenness */
+let fn=7,set=new Set(starts(P[7])),mode='trad';const vec=(s,k,N)=>s.reduce((a,p)=>[a[0]+Math.cos(TAU*k*p/N),a[1]+Math.sin(TAU*k*p/N)],[0,0]),len=(s,N)=>s.length?Math.hypot(...vec(s,s.length,N))/s.length:0,memo={};
+function best(N,k){const y=N+'_'+k;if(memo[y])return memo[y];const v=[];for(let m=1;m<1<<N;m++){const s=[];for(let i=0;i<N;i++)if(m>>i&1)s.push(i);if(s.length==k)v.push(len(s,N))}const M=Math.max(...v);return memo[y]={M,c:v.length}}
+$('fp').innerHTML=[7,9,11].map(k=>`<button data-n="${k}">${sig(k)}</button>`).join('');
+$('fp').onclick=e=>{const b=e.target.closest('button');if(b){fn=+b.dataset.n;set=new Set(starts(P[fn]));four()}};
+$('b1').onclick=()=>{set=new Set(starts(P[fn]));four()};$('b2').onclick=()=>{set=new Set(P[fn].map((_,i)=>i));four()};$('b3').onclick=()=>{const k=P[fn].length;set=new Set();while(set.size<k)set.add(Math.floor(Math.random()*fn));four()};
+function flip(i){set.has(i)?set.size>1&&set.delete(i):set.add(i);four();$('neck').querySelector(`[data-p="${i}"]`)?.focus({preventScroll:true})}
+$('neck').onclick=e=>{const c=e.target.closest('[data-p]');if(c)flip(+c.dataset.p)};$('neck').onkeydown=e=>{const c=e.target.closest('[data-p]');if(c&&(e.key=='Enter'||e.key==' ')){e.preventDefault();e.stopPropagation();flip(+c.dataset.p)}};
+function four(){const N=fn,s=[...set].sort((a,b)=>a-b),k=s.length,q=(r,i)=>[160+r*Math.sin(i*TAU/N),160-r*Math.cos(i*TAU/N)];
+ document.querySelectorAll('#fp button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==N));
+ $('neck').innerHTML=`<circle cx="160" cy="160" r="120" fill="none" stroke="#ffffff55" stroke-width="3"/><polygon points="${s.map(i=>q(120,i).join()).join(' ')}" fill="#b3132b" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>`+Array.from({length:N},(_,i)=>{const[x,y]=q(120,i),o=set.has(i);return`<g class="ps" data-p="${i}" tabindex="0" role="button" aria-pressed="${o}" aria-label="${L('Pulse','Осмина')} ${i+1}"><circle cx="${x}" cy="${y}" r="28" fill="transparent"/><circle cx="${x}" cy="${y}" r="18" fill="${o?'#ffc93c':'#170d0e'}" stroke="${o?'#ffc93c':'#fff'}" stroke-width="2"/><text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-weight="700" font-size="16" fill="${o?'#170d0e':'#fff'}">${i+1}</text></g>`}).join('');
+ const f=130/k,tot=vec(s,k,N),rot=Math.atan2(tot[1],tot[0]);let x=20+0,y=160,a='';const R=130;x=160;a+=`<circle cx="160" cy="160" r="${R}" fill="none" stroke="#ffffff55" stroke-width="3" stroke-dasharray="5 7"/>`;
+ s.forEach(p=>{const h=TAU*k*p/N-(Math.hypot(...tot)>1e-6?rot:0)-Math.PI/2,x2=x+f*Math.cos(h),y2=y+f*Math.sin(h),c=(d,w)=>`${(x2-11*Math.cos(h)+w*Math.sin(h)).toFixed(1)},${(y2-11*Math.sin(h)-w*Math.cos(h)).toFixed(1)}`;a+=`<path d="M${x} ${y}L${x2-8*Math.cos(h)} ${y2-8*Math.sin(h)}" stroke="#fff" stroke-width="4"/><polygon points="${x2},${y2} ${c(0,7)} ${c(0,-7)}" fill="#fff"/>`;x=x2;y=y2});
+ a+=`<path d="M160 160L${x} ${y}" stroke="#ffc93c" stroke-width="3" stroke-dasharray="3 5"/><circle cx="160" cy="160" r="6" fill="#ffc93c"/><text x="160" y="22" text-anchor="middle" font-size="15" fill="#fff">${L('perfectly even','совршено рамномерно')}</text>`;$('chain').innerHTML=a;
+ const v=len(s,N),{M,c}=best(N,k),top=v>M-1e-9;$('ec').textContent=Math.round(v*100);$('mf').style.width=v*100+'%';$('mx').style.left=`calc(${M*100}% - 2px)`;
+ $('vt').textContent=c==1?L('Every pulse is a stroke, so nothing is left to choose.','Секоја осмина е удар, па нема што да се избира.'):top?L(`The top score. No other choice of ${k} out of ${N} pulses beats it, and there are ${c} choices.`,`Највисок резултат. Ниеден друг избор на ${k} од ${N} осмини не е подобар, а можни се ${c}.`):L(`The best of the ${c} ways to choose ${k} out of ${N} pulses reaches ${Math.round(M*100)}, marked in white.`,`Најдобриот од ${c} избори на ${k} од ${N} осмини достигнува ${Math.round(M*100)}, означено со бело.`)}
+/* measured */
+function meas(){$('meas').innerHTML=[[L('On paper, 3:2:2','Во ноти, 3:2:2'),[43,28.5,28.5],['43','29','29']],[L('“Malka moma vada kopa,” village of Luzhnitsa','„Малка мома вада копа“, село Лужница'),[38,29,33]],[L('“Oi le Kale,” village of Kremen','„Ој ле Кале“, село Кремен'),[44,26,30]]].map(([t,v,l])=>`<div class="m"><strong>${t}</strong><div class="bl">${v.map((x,i)=>`<i class="${i?'':'l'}" style="flex:${x}">${(l||v)[i]}</i>`).join('')}</div></div>`).join('')}
+function lang(m){mk=m;document.documentElement.lang=m?'mk':'en';document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=(m?MK:EN)[e.dataset.i]);$('lang').textContent=m?'EN':'МК';$('lang').lang=m?'en':'mk';$('lang').setAttribute('aria-label',m?'English':'Македонски');build();labels();four();meas();if(!playing)say(L('Press Play and listen first.','Притиснете „Пушти“ и прво слушајте.'))}
+$('lang').onclick=()=>{const p=playing;stop();lang(!mk);if(p)start()};
+dur=60/$('tempo').value;lang(new URLSearchParams(location.search).get('lang')==='mk');
+/* slow turn while waiting */
+let last=0;function idle(t){if(!playing&&!still&&!document.hidden){turn-=Math.min(50,t-last)*.012;wheel.setAttribute('transform',`rotate(${turn} 220 226)`)}last=t;requestAnimationFrame(idle)}requestAnimationFrame(idle);
+}</script>
+</body></html>
