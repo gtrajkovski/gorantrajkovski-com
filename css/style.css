@@ -1798,6 +1798,8 @@ body, .nav, .service, .case, .portfolio-card, .contact-card, .artifact, .speakin
 :root[data-theme="dark"] .tone-half { --tone: #F38BC8; }
 .tone-rhythm { --tone: #B8261B; }
 :root[data-theme="dark"] .tone-rhythm { --tone: #FF8E78; }
+.tone-abroad { --tone: #3F7A2E; }
+:root[data-theme="dark"] .tone-abroad { --tone: #A5DB8B; }
 .tone-christmas { --tone: #1E6B4F; }
 :root[data-theme="dark"] .tone-christmas { --tone: #8FF5CB; }
 .tone-two-christmases { --tone: #7A1F55; }
